@@ -62,6 +62,11 @@ sync:
   overlap_minutes: 120
   checksum_search: true
   fail_on_checksum_miss: false
+  # A configured repo the token cannot read keeps its last synced data and is
+  # reported as stale (run annotation + leaderboard.json sync.stale_repos)
+  # instead of failing the whole refresh. A repo that has never synced still
+  # fails the run. Set false to fail on any unreadable repo.
+  keep_stale_repos: true
 
 # -----------------------------------------------------------------------------
 # Pull Requests

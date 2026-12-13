@@ -94,7 +94,9 @@ export async function assertRepoVisible(token, repo) {
     { owner, name }
   );
   if (!data?.repository) {
-    throw new Error(`Configured repo ${repo} is invisible to ORG_READ_TOKEN — refusing to treat that as zero activity.`);
+    const err = new Error(`Configured repo ${repo} is invisible to ORG_READ_TOKEN — refusing to treat that as zero activity.`);
+    err.code = "REPO_INVISIBLE";
+    throw err;
   }
   return data.repository;
 }
