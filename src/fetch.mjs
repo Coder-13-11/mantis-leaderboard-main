@@ -193,6 +193,28 @@ export async function resolveRepos(token, rules) {
   return { repos, warnings };
 }
 
+// A configured repo the token cannot see is not evidence of zero activity, so
+// it is never treated as empty. But one unreadable repo must not freeze the
+// whole board either: from 2026-10-12 every run died on KellisLab/mantis-cli
+// after syncing the other 14 repos, and nothing was saved for two months.
+//
+// If the repo has synced before, keep its last good rows, flag it stale, and
+// carry on. Its own watermark is left alone, so it catches up from there once
+// access is restored. A repo that has never synced still fails the run: there
+// is nothing true to show for it. Any other error (bad credentials, rate
+// limits, gateway failures) still fails the run as before.
+export function staleRepoOrThrow(repo, err, store, rules = {}) {
+  if (err?.code !== "REPO_INVISIBLE") throw err;
+  if (rules.sync?.keep_stale_repos === false) throw err;
+  const last = store?.state?.repos?.[repo]?.lastSuccessAt;
+  if (!last) throw err;
+  return {
+    repo,
+    last_success_at: last,
+    warning: `${repo} is not readable with the current token; kept its data as of ${last}. It stays stale until read access is restored.`,
+  };
+}
+
 export async function fetchActivity(token, repos, lookbackDays, options = {}) {
   const rules = options.rules || { repos, lookback_days: lookbackDays };
   const storeDir = options.storeDir;
@@ -221,6 +243,7 @@ export async function fetchActivity(token, repos, lookbackDays, options = {}) {
     lookback_since: lookbackIso,
     repos: targetRepos,
     warnings: [...(resolved.warnings || [])],
+    stale_repos: [],
     checksums: [],
     checksum_ok: true,
   };
@@ -228,7 +251,17 @@ export async function fetchActivity(token, repos, lookbackDays, options = {}) {
   console.log(`Sync mode=${mode} repos=${targetRepos.length} lookback=${lookbackDays}d`);
 
   for (const repo of targetRepos) {
-    const meta = await assertRepoVisible(token, repo);
+    let meta;
+    try {
+      meta = await assertRepoVisible(token, repo);
+    } catch (err) {
+      const stale = staleRepoOrThrow(repo, err, store, rules);
+      quality.stale_repos.push({ repo, last_success_at: stale.last_success_at });
+      quality.warnings.push(stale.warning);
+      console.warn(`  ! ${stale.warning}`);
+      if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Stale repo::${stale.warning}`);
+      continue;
+    }
     console.log(`  ${repo} (merged-all-time=${meta.pullRequests.totalCount}, issues-all-time=${meta.issues.totalCount})`);
 
     const repoState = store.state.repos?.[repo] || {};
@@ -318,6 +351,12 @@ export async function fetchActivity(token, repos, lookbackDays, options = {}) {
       lastMode: mode,
       nameWithOwner: meta.nameWithOwner,
     };
+  }
+
+  if (targetRepos.length && quality.stale_repos.length === targetRepos.length) {
+    throw new Error(
+      "None of the configured repos is readable with this token. Refusing to republish old data as current: check ORG_READ_TOKEN."
+    );
   }
 
   if (rules.sync?.fail_on_checksum_miss && !quality.checksum_ok) {
