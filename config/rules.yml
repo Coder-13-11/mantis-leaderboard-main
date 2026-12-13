@@ -1,5 +1,5 @@
 # =============================================================================
-# Mantis Leaderboard — Scoring Rules (v4)
+# Mantis Leaderboard — Scoring Rules (v5)
 # -----------------------------------------------------------------------------
 # This file is the SINGLE SOURCE OF TRUTH for how points are awarded.
 # Change point values here and the leaderboard recomputes on the next run.
@@ -13,7 +13,7 @@
 # worth more than a 2-PR day.
 # =============================================================================
 
-version: 4
+version: 5
 
 # How far back to look. Incremental sync only fetches what changed since the
 # last successful run; a daily full audit re-lists the whole window and
@@ -70,12 +70,17 @@ sync:
 # definition of value. High-impact / bug-fix labels are the quality signal.
 pull_requests:
   # bonus(lines) = max_bonus * lines / (lines + half_life_lines)
-  # Size can add at most 4 pts. A 50-line fix and a 1,500-line refactor
-  # should not be an order of magnitude apart.
+  # Size is the difficulty signal we can trust, so it now spans a real range
+  # but still saturates: ~6 for a typo, ~9 at 50 lines, ~13 at 200,
+  # ~18 at 1,000, never above 20. A 50-line fix and a 1,500-line refactor
+  # are ~2x apart, not an order of magnitude.
+  # Was base 10 / max_bonus 4 / half-life 80, which paid a one-line change
+  # ~10 and a 1,000-line feature ~14: size barely mattered, so splitting
+  # work into many tiny PRs paid more than doing it in one.
   points:
-    base: 10            # every merged PR starts here
-    max_bonus: 4        # the most size alone can ever add
-    half_life_lines: 80 # lines at which you've earned half of max_bonus
+    base: 6              # every merged PR starts here
+    max_bonus: 14        # the most size alone can ever add
+    half_life_lines: 200 # lines at which you've earned half of max_bonus
 
   # Dashboard size breakdown only — not used as the main score.
   size_buckets:
@@ -99,7 +104,9 @@ pull_requests:
 
   # Bug-fix PRs: small additive bonus on top of the ship, and they also
   # show up on the bug board via the issue they close when labeled.
-  bug_labels: ["bug", "bugfix", "fix"]
+  # `type:bug` is the label these repos actually use (779 merged PRs); the
+  # other names matched nothing, so the bonus never fired.
+  bug_labels: ["bug", "bugfix", "fix", "type:bug"]
   bug_fix_bonus: 4
 
   exclude_paths:
@@ -117,9 +124,14 @@ pull_requests:
 
   # Rolling 24-hour window, not UTC midnight. 1st and 2nd PR at full
   # value; later PRs still count, at a declining rate. No hard ceiling.
+  # Past the 6th, the n-th PR in 24h is worth 0.35 * 6/n (`tail: harmonic`),
+  # so a burst keeps adding but slowly: a 97-PR day is now ~10 PRs' worth
+  # instead of ~36. Without the tail it scored more than most contributors
+  # earn in a year.
   daily_diminishing:
     window_hours: 24
     factors: [1.0, 1.0, 0.80, 0.65, 0.50, 0.35]
+    tail: harmonic
 
 # -----------------------------------------------------------------------------
 # Reviews
@@ -158,6 +170,7 @@ reviews:
   daily_diminishing:
     window_hours: 24
     factors: [1.0, 1.0, 0.80, 0.65, 0.50, 0.35]
+    tail: harmonic
 
 # -----------------------------------------------------------------------------
 # Issues — SCORING DISABLED
@@ -311,6 +324,12 @@ display:
     - "chatgpt-codex-connector"
     - "copilot-pull-request-reviewer"
     - "copilot-swe-agent"
+    # Review bots. GraphQL reports them without the [bot] suffix, so the
+    # pattern below never caught them; gemini-code-assist was #1 all-time.
+    - "gemini-code-assist"
+    - "Copilot"
+    - "cursor"
+    - "github-code-quality"
   exclude_login_patterns:
     - "\\[bot\\]$"
     - "codex-connector"

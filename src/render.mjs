@@ -347,10 +347,13 @@ function whatCountsSection(meta) {
   const dupes = (is.duplicate_labels || []).join(", ");
   const prDd = pr.daily_diminishing;
   const factors = prDd?.factors || [];
+  const harmonicTail = prDd?.tail === "harmonic";
+  const lastFactor = factors[factors.length - 1];
   const factorNote = factors.length
     ? factors
-        .map((f, i) => `${i + 1}${i === factors.length - 1 ? "+" : ""}=${Math.round(f * 100)}%`)
-        .join(", ")
+        .map((f, i) => `${i + 1}${i === factors.length - 1 && !harmonicTail ? "+" : ""}=${Math.round(f * 100)}%`)
+        .join(", ") +
+      (harmonicTail ? `, then the n-th is ${Math.round(lastFactor * 100)}% × ${factors.length}/n` : "")
     : "";
   const pp = pr.points || {};
   const prMin = pp.base ?? 10;
@@ -383,7 +386,7 @@ function whatCountsSection(meta) {
           <div class="sm">
             <span class="sm-lbl">Typical merged PR</span>
             <span class="sm-val">${prMin}–${prMax} pts</span>
-            <span class="sm-note">base ${prMin} + size bonus up to ${pp.max_bonus ?? 4} (a small input, not the definition of value). High-impact labels ×${pr.multipliers?.high_impact ?? 1.5}${pr.bug_fix_bonus ? ` · bug-fix +${pr.bug_fix_bonus}` : ""}</span>
+            <span class="sm-note">base ${prMin} + size bonus up to ${pp.max_bonus ?? 4}, half of it by ${pp.half_life_lines ?? 80} changed lines, so a typo and a real feature differ but a giant PR cannot run away. Lockfiles and build output do not count. High-impact labels ×${pr.multipliers?.high_impact ?? 1.5}${pr.bug_fix_bonus ? ` · bug-fix +${pr.bug_fix_bonus}` : ""}</span>
           </div>
           <div class="sm">
             <span class="sm-lbl">Same-day extra PRs</span>
@@ -402,8 +405,8 @@ function whatCountsSection(meta) {
           </div>
         </div>
         <p class="score-example">
-          <b>Worked example:</b> two PRs in 24h both score in full. A third is worth 80%, a sixth+ still 35% — never zero.
-          A 71-PR burst is still a burst (most of those PRs sit on the 35% floor), but a 7-PR day is worth more than a 2-PR day.
+          <b>Worked example:</b> two PRs in 24h both score in full. A third is worth 80%, a sixth 35%${harmonicTail ? ", and each one after that a little less" : " and every one after that still 35%"} — never zero.
+          ${harmonicTail ? "A 97-PR day comes to about ten PRs' worth, so a burst cannot look like a month of work," : "A 71-PR burst is still a burst (most of those PRs sit on the 35% floor),"} but a 7-PR day is worth more than a 2-PR day.
           Twenty-seven tickets nobody acts on still cannot beat a merged PR — but twenty-seven that <i>get fixed</i> beat it many times over,
           and that is the point: finding real bugs is valuable, filing is not.
         </p>
