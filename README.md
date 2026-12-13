@@ -17,33 +17,33 @@ code / review / issues ledger.
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **Taksh Kothari** ([@Chessing234](https://github.com/Chessing234)) | **1317** | 326 | 4 | 14 |
-| 2 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **337** | 68 | 0 | 11 |
-| 3 | **Pranava Kumar** ([@PranavaKCode](https://github.com/PranavaKCode)) | **277** | 46 | 0 | 15 |
-| 4 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **150** | 15 | 0 | 4 |
-| 5 | **Amy Wang** ([@amywang2010](https://github.com/amywang2010)) | **146** | 24 | 0 | 20 |
-| 6 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **110** | 8 | 0 | 2 |
-| 7 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **53** | 4 | 0 | 0 |
-| 8 | **Abhijay G** ([@FungousLand1941](https://github.com/FungousLand1941)) | **52** | 4 | 0 | 2 |
-| 9 | **alex_d4v** ([@alex-d4v](https://github.com/alex-d4v)) | **28** | 2 | 0 | 0 |
-| 10 | **Jinha Kim** ([@phi-jkim](https://github.com/phi-jkim)) | **28** | 2 | 0 | 0 |
+| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **144** | 32 | 0 | 0 |
+| 2 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
+| 3 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **97** | 8 | 0 | 0 |
+| 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
+| 5 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
+| 6 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
+| 7 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
+| 8 | [@SaadQacif](https://github.com/SaadQacif) | **36** | 2 | 0 | 3 |
+| 9 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **31** | 2 | 0 | 0 |
+| 10 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **29** | 2 | 0 | 0 |
 
 #### Past 14 Days
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **Taksh Kothari** ([@Chessing234](https://github.com/Chessing234)) | **1512** | 340 | 16 | 17 |
-| 2 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **932** | 187 | 1 | 145 |
-| 3 | **Pranava Kumar** ([@PranavaKCode](https://github.com/PranavaKCode)) | **523** | 87 | 0 | 19 |
-| 4 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **290** | 29 | 0 | 18 |
-| 5 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **223** | 17 | 0 | 2 |
-| 6 | **Amy Wang** ([@amywang2010](https://github.com/amywang2010)) | **146** | 24 | 0 | 20 |
-| 7 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **143** | 11 | 0 | 0 |
-| 8 | **Aly Dhedhi** ([@dhedhialy](https://github.com/dhedhialy)) | **80** | 7 | 0 | 0 |
-| 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **70** | 7 | 0 | 0 |
-| 10 | **Abhijay G** ([@FungousLand1941](https://github.com/FungousLand1941)) | **58** | 4 | 1 | 19 |
+| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **309** | 48 | 0 | 0 |
+| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **182** | 14 | 0 | 0 |
+| 3 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **153** | 10 | 1 | 0 |
+| 4 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **145** | 12 | 2 | 12 |
+| 5 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
+| 6 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **96** | 9 | 0 | 0 |
+| 7 | **Amy Wang** ([@amywang2010](https://github.com/amywang2010)) | **86** | 5 | 0 | 0 |
+| 8 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **84** | 9 | 0 | 4 |
+| 9 | [@VishwanathanV](https://github.com/VishwanathanV) | **78** | 5 | 0 | 0 |
+| 10 | [@Cypherspec](https://github.com/Cypherspec) | **60** | 4 | 0 | 0 |
 
-_Last updated: Sun, 11 Oct 2026 23:57:24 GMT_
+_Last updated: Sun, 13 Dec 2026 15:26:10 GMT_
 <!-- LEADERBOARD:END -->
 
 
