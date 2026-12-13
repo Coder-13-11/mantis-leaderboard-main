@@ -117,9 +117,30 @@ function hasThirdPartyLabel(entity, wanted, filerLogin) {
   });
 }
 
+// GitHub names the same bot two ways: REST gives "gemini-code-assist[bot]",
+// GraphQL gives plain "gemini-code-assist". Reviews come from GraphQL, so the
+// [bot] rule alone let review bots through. That put gemini-code-assist at #1
+// on the all-time board. Any login seen with a [bot] suffix anywhere in the
+// activity is treated as a bot under its bare name too.
+export function botLoginsSeen(activity) {
+  const bots = new Set();
+  const note = (login) => {
+    const m = /^(.+)\[bot\]$/i.exec(String(login || ""));
+    if (m) bots.add(m[1].toLowerCase());
+  };
+  for (const p of activity?.pullRequests || []) {
+    note(p.author?.login);
+    for (const r of p.reviews?.nodes || []) note(r.author?.login);
+    for (const c of p.reviewComments?.nodes || []) note(c.author?.login);
+  }
+  for (const i of activity?.issues || []) note(i.author?.login);
+  return bots;
+}
+
 // Build a login exclusion checker from config (exact logins + patterns).
-// Humans only: listed bots, [bot] suffixes, case-insensitive exact matches.
-export function buildLoginExcluder(rules) {
+// Humans only: listed bots, [bot] suffixes, case-insensitive exact matches,
+// and bare names of bots seen elsewhere with a [bot] suffix.
+export function buildLoginExcluder(rules, knownBots = new Set()) {
   const exact = new Set(
     (rules.display?.exclude_logins || []).map((l) => String(l).toLowerCase())
   );
@@ -138,6 +159,7 @@ export function buildLoginExcluder(rules) {
     const key = String(login).toLowerCase();
     if (exact.has(key)) return true;
     if (key.endsWith("[bot]")) return true;
+    if (knownBots.has(key)) return true;
     return patterns.some((re) => re.test(login));
   };
 }
@@ -204,11 +226,23 @@ function addCount(user, category, earnedAt, n = 1) {
 // Same-window diminishing factor for the n-th event of a category.
 // Prefers an explicit factors table (1st, 2nd, …, last repeats). Falls back
 // to the older after/decay/min_factor curve if that's what's configured.
+//
+// `tail: harmonic` (optional) shrinks the factor past the end of the table as
+// last * len / n instead of repeating the last entry forever. Without it a
+// 97-PR day paid 35% of a full PR for each of the last 92, so one burst was
+// worth more than most contributors' whole year. With it a burst still adds
+// up (log-like, never negative), and a steady pace of n a day earns the same
+// as a steady pace of len a day: more volume never scores LESS, it just stops
+// scoring more. (A geometric tail would make 20 a day score below 6 a day.)
 export function diminishingFactor(nth, cfg) {
   if (!cfg) return 1;
   if (Array.isArray(cfg.factors) && cfg.factors.length) {
-    const i = Math.max(1, nth) - 1;
-    return cfg.factors[Math.min(i, cfg.factors.length - 1)];
+    const n = Math.max(1, nth);
+    const len = cfg.factors.length;
+    const last = cfg.factors[len - 1];
+    if (n <= len) return cfg.factors[n - 1];
+    if (cfg.tail === "harmonic") return (last * len) / n;
+    return last;
   }
   if (!Number.isFinite(cfg.after) || nth <= cfg.after) return 1;
   return Math.max(cfg.min_factor ?? 0, (cfg.decay ?? 1) ** (nth - cfg.after));
@@ -416,7 +450,7 @@ export function score(activity, rules, manual = {}, identities = {}) {
   const rv = rules.reviews;
   const is = rules.issues;
   const excludeRes = (pr.exclude_paths || []).map(globToRegExp);
-  const isExcluded = buildLoginExcluder(rules);
+  const isExcluded = buildLoginExcluder(rules, botLoginsSeen(activity));
 
   const prTimes = {};
   const reviewTimes = {};

@@ -729,3 +729,63 @@ test("score is auditable: ledger + window breakdown sum to the total", () => {
   assert.equal(alice.windowDimensions[7].overall, alice.windows[7]);
   assert.ok(alice.ledger.some((e) => e.ref === "KellisLab/Mantis#4"));
 });
+
+test("harmonic tail: a burst keeps adding, but steady high volume never scores less", () => {
+  const cfg = { factors: FACTORS, tail: "harmonic" };
+  assert.equal(diminishingFactor(6, cfg), 0.35);
+  assert.equal(diminishingFactor(12, cfg), 0.35 * 6 / 12);
+  // One burst from an empty window: the running total always grows...
+  let total = 0;
+  let prev = 0;
+  for (let n = 1; n <= 100; n++) {
+    total += diminishingFactor(n, cfg);
+    assert.ok(total > prev);
+    prev = total;
+  }
+  // ...but 100 in a day is worth ~10 PRs, not ~37.
+  assert.ok(total < 11, `100-PR burst worth ${total.toFixed(1)} PRs`);
+  // Steady state: at r a day each event sees r-1 others in its window, so a
+  // day pays r * f(r). That must never drop as r grows past the table.
+  for (let r = 6; r < 60; r++) {
+    assert.ok(r * diminishingFactor(r, cfg) <= (r + 1) * diminishingFactor(r + 1, cfg) + 1e-9);
+  }
+  // Without `tail`, the old behaviour (last factor repeats) is unchanged.
+  assert.equal(diminishingFactor(50, { factors: FACTORS }), 0.35);
+});
+
+test("a review bot is excluded under its bare GraphQL name", () => {
+  const now = new Date().toISOString();
+  const users = score(
+    {
+      pullRequests: [
+        pr({
+          mergedAt: now,
+          additions: 120,
+          reviews: [
+            {
+              id: "r1",
+              state: "COMMENTED",
+              body: "## Code Review\nThis pull request refactors the loader and adds caching for the index.",
+              submittedAt: now,
+              author: { login: "gemini-code-assist" }, // GraphQL: no [bot]
+            },
+          ],
+          reviewComments: [
+            {
+              id: "c1",
+              author: { login: "gemini-code-assist[bot]" }, // REST: with [bot]
+              body: "Consider handling the empty-cache case here.",
+              createdAt: now,
+            },
+          ],
+        }),
+      ],
+      issues: [],
+    },
+    rules
+  );
+  assert.deepEqual(
+    users.map((u) => u.login),
+    ["alice"]
+  );
+});

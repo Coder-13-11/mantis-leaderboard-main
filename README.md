@@ -79,20 +79,20 @@ any person to see the ledger.
 
 | Contribution | Points | Notes |
 | ------------ | ------ | ----- |
-| Merged PR | 10–14 | small saturating size bonus (at most +4). High-impact label ×1.5. Bug-fix label +4 |
-| Docs PR | same 10–14 | classified separately, not a flat +25% |
-| Extra PRs in 24h | ×100 / 100 / 80 / 65 / 50 / 35% | 1st…6th+. Rolling 24 hours, **no hard cap** |
+| Merged PR | 6–20 | base 6 + saturating size bonus up to 14 (half of it by 200 changed lines): ~6 for a typo, ~9 at 50 lines, ~13 at 200, ~18 at 1,000. High-impact label ×1.5. Bug-fix label (`type:bug`, `bug`) +4 |
+| Docs PR | same 6–20 | classified separately, not a flat +25% |
+| Extra PRs in 24h | ×100 / 100 / 80 / 65 / 50 / 35%, then 35% × 6/n | 1st…6th, then slowly less. Rolling 24 hours, **no hard cap**. A 97-PR day ≈ 10 PRs' worth |
 | Commented / approved / changes requested | 4 / 6 / 8 | outcome, not character count. +3 inline, +2 nontrivial PR, +4 if requested changes later merge |
-| Issue opened | 1 | Scored, with steeper 24h decay than PRs so volume cannot dominate |
-| Issue closed | 0 | Closing a ticket is not the work — too easy to farm |
-| Bug report | 6 | `bug` / `defect` label |
-| Confirmed / high-impact issue | 10 / 16 | Maintainer `confirmed` or `priority`/`impact` label |
-| `difficulty: 1…6` | 3–36 | Replaces the file points when labeled |
-| First PR / review / bug | badge | not a point multiplier |
+| Issues | 0 | tracked and shown as activity, not scored (see `issues:` in `config/rules.yml`) |
+
+Bots never rank. GitHub reports a bot as `name[bot]` over REST but plain
+`name` over GraphQL, so any login also seen with a `[bot]` suffix is
+excluded under both names, on top of `display.exclude_logins`.
 
 **Anti-gaming:** diminishing returns on PRs and reviews in a rolling 24-hour
-window. Issues decay faster: 27 chores cannot overtake a merged PR. Closing
-a ticket scores nothing. Tunable in [`config/rules.yml`](config/rules.yml).
+window, shrinking past the 6th so bursts level off. Size saturates, so a
+huge generated PR is worth at most ~3x a small fix. Closing a ticket scores
+nothing. Tunable in [`config/rules.yml`](config/rules.yml).
 
 ### Exactly what counts (the questions people actually ask)
 
