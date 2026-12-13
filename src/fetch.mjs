@@ -193,7 +193,11 @@ export async function resolveRepos(token, rules) {
   return { repos, warnings };
 }
 
-export async function fetchActivity(token, repos, lookbackDays, options = {}) {
+export function repoReadToken(repo, orgToken, cliToken) {
+  return repo.toLowerCase() === "kellislab/mantis-cli" && cliToken ? cliToken : orgToken;
+}
+
+export async function fetchActivity(orgToken, repos, lookbackDays, options = {}) {
   const rules = options.rules || { repos, lookback_days: lookbackDays };
   const storeDir = options.storeDir;
   if (!storeDir && !options.store) {
@@ -212,7 +216,7 @@ export async function fetchActivity(token, repos, lookbackDays, options = {}) {
     console.log("  empty event store — forcing full backfill");
   }
 
-  const resolved = options.reposResolved || (await resolveRepos(token, { ...rules, repos }));
+  const resolved = options.reposResolved || (await resolveRepos(orgToken, { ...rules, repos }));
   const targetRepos = resolved.repos;
   const quality = {
     mode,
@@ -228,6 +232,7 @@ export async function fetchActivity(token, repos, lookbackDays, options = {}) {
   console.log(`Sync mode=${mode} repos=${targetRepos.length} lookback=${lookbackDays}d`);
 
   for (const repo of targetRepos) {
+    const token = repoReadToken(repo, orgToken, options.cliReadToken);
     const meta = await assertRepoVisible(token, repo);
     console.log(`  ${repo} (merged-all-time=${meta.pullRequests.totalCount}, issues-all-time=${meta.issues.totalCount})`);
 

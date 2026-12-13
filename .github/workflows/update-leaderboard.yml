@@ -59,6 +59,7 @@ jobs:
       - name: Build leaderboard
         env:
           GH_TOKEN: ${{ secrets.ORG_READ_TOKEN }}
+          MANTIS_CLI_READ_TOKEN: ${{ secrets.MANTIS_CLI_READ_TOKEN }}
           SYNC_MODE: ${{ env.SYNC_MODE }}
         run: npm run build
 

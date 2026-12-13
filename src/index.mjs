@@ -44,6 +44,7 @@ async function main() {
   const mode = process.env.SYNC_MODE || "incremental";
   console.log(`Fetching activity (mode=${mode}, lookback=${rules.lookback_days}d)...`);
   const activity = await fetchActivity(token, rules.repos, rules.lookback_days, {
+    cliReadToken: process.env.MANTIS_CLI_READ_TOKEN,
     rules,
     storeDir: STORE_DIR,
     mode,
