@@ -19,21 +19,21 @@ code / review / issues ledger.
 | :--: | :---------- | -----: | --: | ------: | -----: |
 | 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
 | 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **97** | 8 | 0 | 0 |
-| 3 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **81** | 23 | 0 | 0 |
-| 4 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
-| 5 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
-| 6 | [@SaadQacif](https://github.com/SaadQacif) | **36** | 2 | 0 | 3 |
-| 7 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **31** | 2 | 0 | 0 |
-| 8 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **29** | 2 | 0 | 0 |
-| 9 | **Akash Gundimeda** ([@Gun-Akash](https://github.com/Gun-Akash)) | **19** | 1 | 0 | 0 |
-| 10 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
+| 3 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **66** | 22 | 0 | 0 |
+| 4 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
+| 5 | **Akash Gundimeda** ([@Gun-Akash](https://github.com/Gun-Akash)) | **19** | 1 | 0 | 0 |
+| 6 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
+| 7 | **Anikait Rana** ([@Penguinz3](https://github.com/Penguinz3)) | **16** | 1 | 0 | 0 |
+| 8 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **15** | 1 | 0 | 0 |
+| 9 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **11** | 1 | 0 | 0 |
+| 10 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
 
 #### Past 14 Days
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **232** | 39 | 0 | 0 |
-| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **162** | 13 | 0 | 0 |
+| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **218** | 38 | 0 | 0 |
+| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **149** | 12 | 0 | 0 |
 | 3 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
 | 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
 | 5 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **96** | 9 | 0 | 0 |
@@ -41,9 +41,9 @@ code / review / issues ledger.
 | 7 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
 | 8 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
 | 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **41** | 3 | 0 | 1 |
-| 10 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **40** | 3 | 0 | 3 |
+| 10 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
 
-_Last updated: Tue, 15 Dec 2026 20:51:55 GMT_
+_Last updated: Wed, 16 Dec 2026 09:29:28 GMT_
 <!-- LEADERBOARD:END -->
 
 
