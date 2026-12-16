@@ -20,7 +20,7 @@ code / review / issues ledger.
 | 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
 | 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **97** | 8 | 0 | 0 |
 | 3 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **66** | 22 | 0 | 0 |
-| 4 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
+| 4 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
 | 5 | **Akash Gundimeda** ([@Gun-Akash](https://github.com/Gun-Akash)) | **19** | 1 | 0 | 0 |
 | 6 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
 | 7 | **Anikait Rana** ([@Penguinz3](https://github.com/Penguinz3)) | **16** | 1 | 0 | 0 |
@@ -32,18 +32,18 @@ code / review / issues ledger.
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **218** | 38 | 0 | 0 |
+| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **197** | 35 | 0 | 0 |
 | 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **149** | 12 | 0 | 0 |
 | 3 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
 | 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
 | 5 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **96** | 9 | 0 | 0 |
-| 6 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **65** | 4 | 0 | 0 |
-| 7 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
-| 8 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
+| 6 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
+| 7 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
+| 8 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **47** | 3 | 0 | 0 |
 | 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **41** | 3 | 0 | 1 |
 | 10 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
 
-_Last updated: Wed, 16 Dec 2026 09:29:28 GMT_
+_Last updated: Wed, 16 Dec 2026 19:37:20 GMT_
 <!-- LEADERBOARD:END -->
 
 
