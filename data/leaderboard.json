@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:02:32.632Z",
+  "generated_at": "2026-12-17T07:05:40.807Z",
   "repos": [
     "KellisLab/Mantis",
     "KellisLab/MantisAPI",
@@ -63,8 +63,8 @@
   },
   "rules_version": 5,
   "sync": {
-    "mode": "incremental",
-    "run_started_at": "2026-12-17T01:02:00.729Z",
+    "mode": "full",
+    "run_started_at": "2026-12-17T07:05:00.127Z",
     "lookback_days": 365,
     "lookback_since": "2025-12-17T00:00:00.000Z",
     "repos": [
@@ -138,13 +138,86 @@
         "last_success_at": "2026-10-11T23:56:17.557Z"
       }
     ],
-    "checksums": [],
+    "checksums": [
+      {
+        "repo": "KellisLab/Mantis_SDK",
+        "search_merged": 10,
+        "listed_merged": 10,
+        "search_issues_created": 3,
+        "listed_issues_created": 3,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/MantisExtensions",
+        "search_merged": 0,
+        "listed_merged": 0,
+        "search_issues_created": 0,
+        "listed_issues_created": 0,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/MantisExtensionsBackend",
+        "search_merged": 1,
+        "listed_merged": 1,
+        "search_issues_created": 0,
+        "listed_issues_created": 0,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/Mantis-Discord-Bot",
+        "search_merged": 11,
+        "listed_merged": 11,
+        "search_issues_created": 3,
+        "listed_issues_created": 3,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/mantis_transcribe_minutes",
+        "search_merged": 0,
+        "listed_merged": 0,
+        "search_issues_created": 0,
+        "listed_issues_created": 0,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/mantis_course",
+        "search_merged": 0,
+        "listed_merged": 0,
+        "search_issues_created": 0,
+        "listed_issues_created": 0,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/generator-mantis",
+        "search_merged": 0,
+        "listed_merged": 0,
+        "search_issues_created": 0,
+        "listed_issues_created": 0,
+        "pr_delta": 0,
+        "issue_delta": 0
+      },
+      {
+        "repo": "KellisLab/MantisDiscovery",
+        "search_merged": 7,
+        "listed_merged": 7,
+        "search_issues_created": 0,
+        "listed_issues_created": 0,
+        "pr_delta": 0,
+        "issue_delta": 0
+      }
+    ],
     "checksum_ok": true,
     "event_counts": {
-      "prs": 6860,
-      "issues": 4217,
+      "prs": 6858,
+      "issues": 4216,
       "reviews": 20595,
-      "review_comments": 18432
+      "review_comments": 18326
     }
   },
   "review_rules": {
@@ -600,12 +673,12 @@
         }
       ],
       "windows": {
-        "7": 115,
+        "7": 98,
         "14": 115
       },
       "windowCounts": {
         "7": {
-          "prs": 10,
+          "prs": 9,
           "reviews": 2,
           "confirmed_issues": 12,
           "fixed_bonuses": 0,
@@ -631,7 +704,7 @@
       },
       "windowBreakdown": {
         "7": {
-          "pr": 95,
+          "pr": 78,
           "review": 12,
           "issue": 0,
           "docs": 8,
@@ -647,8 +720,8 @@
       },
       "windowDimensions": {
         "7": {
-          "overall": 115,
-          "shipping": 95,
+          "overall": 98,
+          "shipping": 78,
           "review": 12,
           "bugs": 0,
           "docs": 8
@@ -663,16 +736,6 @@
       },
       "windowLedger": {
         "7": [
-          {
-            "at": "2026-12-10T02:14:42Z",
-            "category": "pr",
-            "points": 17,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6693",
-            "title": "fix(waypoints): restore the saved map camera, not only the cluster depth",
-            "url": "https://github.com/KellisLab/Mantis/pull/6693",
-            "notes": []
-          },
           {
             "at": "2026-12-10T20:53:34Z",
             "category": "docs",
@@ -957,7 +1020,7 @@
           }
         ]
       },
-      "rolling_total": 115,
+      "rolling_total": 98,
       "rank": 1
     },
     {
@@ -2539,12 +2602,12 @@
         }
       ],
       "windows": {
-        "7": 97,
+        "7": 77,
         "14": 128
       },
       "windowCounts": {
         "7": {
-          "prs": 8,
+          "prs": 7,
           "reviews": 0,
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
@@ -2570,7 +2633,7 @@
       },
       "windowBreakdown": {
         "7": {
-          "pr": 97,
+          "pr": 77,
           "review": 0,
           "issue": 0,
           "docs": 0,
@@ -2586,8 +2649,8 @@
       },
       "windowDimensions": {
         "7": {
-          "overall": 97,
-          "shipping": 97,
+          "overall": 77,
+          "shipping": 77,
           "review": 0,
           "bugs": 0,
           "docs": 0
@@ -2602,16 +2665,6 @@
       },
       "windowLedger": {
         "7": [
-          {
-            "at": "2026-12-10T01:24:12Z",
-            "category": "pr",
-            "points": 20,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6692",
-            "title": "Embedding Lab: an interpretability workspace for any map",
-            "url": "https://github.com/KellisLab/Mantis/pull/6692",
-            "notes": []
-          },
           {
             "at": "2026-12-10T08:35:59Z",
             "category": "pr",
@@ -2822,1146 +2875,8 @@
           }
         ]
       },
-      "rolling_total": 97,
+      "rolling_total": 77,
       "rank": 2
-    },
-    {
-      "login": "kaapra081",
-      "name": "Kaavin Prasanna",
-      "total": 126,
-      "days": {
-        "2026-07-17": 9,
-        "2026-07-19": 9,
-        "2026-08-11": 12,
-        "2026-12-06": 15,
-        "2026-12-09": 15,
-        "2026-12-10": 45,
-        "2026-12-11": 21
-      },
-      "dayCounts": {
-        "2026-07-17": {
-          "prs": 1,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-07-19": {
-          "prs": 1,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-08-11": {
-          "prs": 1,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 1
-        },
-        "2026-08-14": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 1,
-          "issues_closed": 1,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-12-06": {
-          "prs": 1,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-12-09": {
-          "prs": 1,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-12-10": {
-          "prs": 6,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-12-11": {
-          "prs": 16,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-07-24": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 1,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        }
-      },
-      "dayBreakdown": {
-        "2026-07-17": {
-          "pr": 9,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-07-19": {
-          "pr": 9,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-08-11": {
-          "pr": 12,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-12-06": {
-          "pr": 15,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-12-09": {
-          "pr": 15,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-12-10": {
-          "pr": 45,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-12-11": {
-          "pr": 21,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        }
-      },
-      "breakdown": {
-        "pr": 126,
-        "review": 0,
-        "issue": 0,
-        "docs": 0,
-        "other": 0
-      },
-      "counts": {
-        "prs": 27,
-        "reviews": 0,
-        "confirmed_issues": 1,
-        "fixed_bonuses": 0,
-        "manual": 0,
-        "prs_coauthored": 1,
-        "issues_closed": 1,
-        "review_submissions": 0,
-        "docs_prs": 0,
-        "bug_prs": 1
-      },
-      "sizes": {
-        "XS": 0,
-        "S": 13,
-        "M": 10,
-        "L": 4,
-        "XL": 0
-      },
-      "contributions": [],
-      "ledger": [
-        {
-          "at": "2026-07-17T02:47:41Z",
-          "category": "pr",
-          "points": 9,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#2970",
-          "title": "fix(experimental-map): keep bag connection lines anchored when the bag label goes off-screen (#2938)",
-          "url": "https://github.com/KellisLab/Mantis/pull/2970",
-          "notes": []
-        },
-        {
-          "at": "2026-07-19T16:34:01Z",
-          "category": "pr",
-          "points": 9,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#2925",
-          "title": "fix(workflows): make the sidebar save button say what it does (#2920)",
-          "url": "https://github.com/KellisLab/Mantis/pull/2925",
-          "notes": []
-        },
-        {
-          "at": "2026-08-11T23:00:58Z",
-          "category": "pr",
-          "points": 12,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#3835",
-          "title": "Fix XLSX tabular upload preview parsing",
-          "url": "https://github.com/KellisLab/Mantis/pull/3835",
-          "notes": [
-            "bug fix"
-          ]
-        },
-        {
-          "at": "2026-12-06T19:10:30Z",
-          "category": "pr",
-          "points": 15,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6671",
-          "title": "Allow creating empty semantic Spaces",
-          "url": "https://github.com/KellisLab/Mantis/pull/6671",
-          "notes": []
-        },
-        {
-          "at": "2026-12-09T04:10:04Z",
-          "category": "pr",
-          "points": 15,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6687",
-          "title": "feat(extensions): support temporary map point highlights",
-          "url": "https://github.com/KellisLab/Mantis/pull/6687",
-          "notes": []
-        },
-        {
-          "at": "2026-12-10T03:15:28Z",
-          "category": "pr",
-          "points": 14,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6694",
-          "title": "Show errors when Audio Space creation fails",
-          "url": "https://github.com/KellisLab/Mantis/pull/6694",
-          "notes": [
-            "2th in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-12-10T05:07:21Z",
-          "category": "pr",
-          "points": 11,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6695",
-          "title": "Keep Virtual Manolis archive deploys on the frontend",
-          "url": "https://github.com/KellisLab/Mantis/pull/6695",
-          "notes": [
-            "2th in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-12-10T06:09:20Z",
-          "category": "pr",
-          "points": 6,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6696",
-          "title": "Label feedback entry points Report a Bug",
-          "url": "https://github.com/KellisLab/Mantis/pull/6696",
-          "notes": [
-            "3th in 24h ×0.8"
-          ]
-        },
-        {
-          "at": "2026-12-10T06:09:44Z",
-          "category": "pr",
-          "points": 4,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6697",
-          "title": "Show Home search suggestions above the input",
-          "url": "https://github.com/KellisLab/Mantis/pull/6697",
-          "notes": [
-            "4th in 24h ×0.65"
-          ]
-        },
-        {
-          "at": "2026-12-10T06:10:07Z",
-          "category": "pr",
-          "points": 5,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6698",
-          "title": "Preserve Markdown code during math normalization",
-          "url": "https://github.com/KellisLab/Mantis/pull/6698",
-          "notes": [
-            "5th in 24h ×0.5"
-          ]
-        },
-        {
-          "at": "2026-12-10T22:37:27Z",
-          "category": "pr",
-          "points": 5,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6701",
-          "title": "Recover completed uploads in Space creation",
-          "url": "https://github.com/KellisLab/Mantis/pull/6701",
-          "notes": [
-            "6th in 24h ×0.35"
-          ]
-        },
-        {
-          "at": "2026-12-11T00:03:03Z",
-          "category": "pr",
-          "points": 3,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6704",
-          "title": "Show CSV map creation validation details",
-          "url": "https://github.com/KellisLab/Mantis/pull/6704",
-          "notes": [
-            "7th in 24h ×0.29999999999999993"
-          ]
-        },
-        {
-          "at": "2026-12-11T00:03:06Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6705",
-          "title": "Test workspace split resizing and panel reopening",
-          "url": "https://github.com/KellisLab/Mantis/pull/6705",
-          "notes": [
-            "8th in 24h ×0.26249999999999996"
-          ]
-        },
-        {
-          "at": "2026-12-11T00:26:52Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6706",
-          "title": "Assert one Projection model status check on open",
-          "url": "https://github.com/KellisLab/Mantis/pull/6706",
-          "notes": [
-            "9th in 24h ×0.23333333333333328"
-          ]
-        },
-        {
-          "at": "2026-12-11T01:19:38Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6714",
-          "title": "Test sidebar scroll persistence during navigation",
-          "url": "https://github.com/KellisLab/Mantis/pull/6714",
-          "notes": [
-            "10th in 24h ×0.20999999999999996"
-          ]
-        },
-        {
-          "at": "2026-12-11T01:19:42Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6713",
-          "title": "Clarify scheduled workflow run history",
-          "url": "https://github.com/KellisLab/Mantis/pull/6713",
-          "notes": [
-            "11th in 24h ×0.1909090909090909"
-          ]
-        },
-        {
-          "at": "2026-12-11T02:30:34Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6715",
-          "title": "Prevent autofill in workflow model fields",
-          "url": "https://github.com/KellisLab/Mantis/pull/6715",
-          "notes": [
-            "12th in 24h ×0.17499999999999996"
-          ]
-        },
-        {
-          "at": "2026-12-11T02:30:38Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6716",
-          "title": "Ignore stale Inspector reference responses",
-          "url": "https://github.com/KellisLab/Mantis/pull/6716",
-          "notes": [
-            "13th in 24h ×0.16153846153846152"
-          ]
-        },
-        {
-          "at": "2026-12-11T02:30:41Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6717",
-          "title": "Stop Composer tool spinners when a turn ends",
-          "url": "https://github.com/KellisLab/Mantis/pull/6717",
-          "notes": [
-            "14th in 24h ×0.14999999999999997"
-          ]
-        },
-        {
-          "at": "2026-12-11T02:30:45Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6718",
-          "title": "Test featured Space cards at mobile width",
-          "url": "https://github.com/KellisLab/Mantis/pull/6718",
-          "notes": [
-            "15th in 24h ×0.13999999999999999"
-          ]
-        },
-        {
-          "at": "2026-12-11T03:24:59Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6719",
-          "title": "Show when Composer cannot copy an answer",
-          "url": "https://github.com/KellisLab/Mantis/pull/6719",
-          "notes": [
-            "15th in 24h ×0.13999999999999999"
-          ]
-        },
-        {
-          "at": "2026-12-11T03:25:07Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6721",
-          "title": "Name Magic Lasso in Timeline selections",
-          "url": "https://github.com/KellisLab/Mantis/pull/6721",
-          "notes": [
-            "16th in 24h ×0.13124999999999998"
-          ]
-        },
-        {
-          "at": "2026-12-11T03:25:15Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6722",
-          "title": "Clear stale map search results when switching modes",
-          "url": "https://github.com/KellisLab/Mantis/pull/6722",
-          "notes": [
-            "17th in 24h ×0.12352941176470586"
-          ]
-        },
-        {
-          "at": "2026-12-11T04:20:51Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6723",
-          "title": "Filter Space search results by author and ownership",
-          "url": "https://github.com/KellisLab/Mantis/pull/6723",
-          "notes": [
-            "18th in 24h ×0.11666666666666664"
-          ]
-        },
-        {
-          "at": "2026-12-11T04:22:35Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6724",
-          "title": "Make inline Composer Bag citations more compact",
-          "url": "https://github.com/KellisLab/Mantis/pull/6724",
-          "notes": [
-            "19th in 24h ×0.11052631578947367"
-          ]
-        },
-        {
-          "at": "2026-12-11T04:45:54Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6725",
-          "title": "Fit Home controls and activity to the available width",
-          "url": "https://github.com/KellisLab/Mantis/pull/6725",
-          "notes": [
-            "20th in 24h ×0.10499999999999998"
-          ]
-        },
-        {
-          "at": "2026-12-11T05:52:50Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#6720",
-          "title": "Keep quoted commas inside Keywords panel terms",
-          "url": "https://github.com/KellisLab/Mantis/pull/6720",
-          "notes": [
-            "20th in 24h ×0.10499999999999998"
-          ]
-        }
-      ],
-      "windows": {
-        "7": 66,
-        "14": 96
-      },
-      "windowCounts": {
-        "7": {
-          "prs": 22,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "14": {
-          "prs": 24,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        }
-      },
-      "windowBreakdown": {
-        "7": {
-          "pr": 66,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "14": {
-          "pr": 96,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        }
-      },
-      "windowDimensions": {
-        "7": {
-          "overall": 66,
-          "shipping": 66,
-          "review": 0,
-          "bugs": 0,
-          "docs": 0
-        },
-        "14": {
-          "overall": 96,
-          "shipping": 96,
-          "review": 0,
-          "bugs": 0,
-          "docs": 0
-        }
-      },
-      "windowLedger": {
-        "7": [
-          {
-            "at": "2026-12-10T03:15:28Z",
-            "category": "pr",
-            "points": 14,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6694",
-            "title": "Show errors when Audio Space creation fails",
-            "url": "https://github.com/KellisLab/Mantis/pull/6694",
-            "notes": [
-              "2th in 24h ×1"
-            ]
-          },
-          {
-            "at": "2026-12-10T05:07:21Z",
-            "category": "pr",
-            "points": 11,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6695",
-            "title": "Keep Virtual Manolis archive deploys on the frontend",
-            "url": "https://github.com/KellisLab/Mantis/pull/6695",
-            "notes": [
-              "2th in 24h ×1"
-            ]
-          },
-          {
-            "at": "2026-12-10T06:09:20Z",
-            "category": "pr",
-            "points": 6,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6696",
-            "title": "Label feedback entry points Report a Bug",
-            "url": "https://github.com/KellisLab/Mantis/pull/6696",
-            "notes": [
-              "3th in 24h ×0.8"
-            ]
-          },
-          {
-            "at": "2026-12-10T06:09:44Z",
-            "category": "pr",
-            "points": 4,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6697",
-            "title": "Show Home search suggestions above the input",
-            "url": "https://github.com/KellisLab/Mantis/pull/6697",
-            "notes": [
-              "4th in 24h ×0.65"
-            ]
-          },
-          {
-            "at": "2026-12-10T06:10:07Z",
-            "category": "pr",
-            "points": 5,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6698",
-            "title": "Preserve Markdown code during math normalization",
-            "url": "https://github.com/KellisLab/Mantis/pull/6698",
-            "notes": [
-              "5th in 24h ×0.5"
-            ]
-          },
-          {
-            "at": "2026-12-10T22:37:27Z",
-            "category": "pr",
-            "points": 5,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6701",
-            "title": "Recover completed uploads in Space creation",
-            "url": "https://github.com/KellisLab/Mantis/pull/6701",
-            "notes": [
-              "6th in 24h ×0.35"
-            ]
-          },
-          {
-            "at": "2026-12-11T00:03:03Z",
-            "category": "pr",
-            "points": 3,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6704",
-            "title": "Show CSV map creation validation details",
-            "url": "https://github.com/KellisLab/Mantis/pull/6704",
-            "notes": [
-              "7th in 24h ×0.29999999999999993"
-            ]
-          },
-          {
-            "at": "2026-12-11T00:03:06Z",
-            "category": "pr",
-            "points": 2,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6705",
-            "title": "Test workspace split resizing and panel reopening",
-            "url": "https://github.com/KellisLab/Mantis/pull/6705",
-            "notes": [
-              "8th in 24h ×0.26249999999999996"
-            ]
-          },
-          {
-            "at": "2026-12-11T00:26:52Z",
-            "category": "pr",
-            "points": 2,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6706",
-            "title": "Assert one Projection model status check on open",
-            "url": "https://github.com/KellisLab/Mantis/pull/6706",
-            "notes": [
-              "9th in 24h ×0.23333333333333328"
-            ]
-          },
-          {
-            "at": "2026-12-11T01:19:38Z",
-            "category": "pr",
-            "points": 2,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6714",
-            "title": "Test sidebar scroll persistence during navigation",
-            "url": "https://github.com/KellisLab/Mantis/pull/6714",
-            "notes": [
-              "10th in 24h ×0.20999999999999996"
-            ]
-          },
-          {
-            "at": "2026-12-11T01:19:42Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6713",
-            "title": "Clarify scheduled workflow run history",
-            "url": "https://github.com/KellisLab/Mantis/pull/6713",
-            "notes": [
-              "11th in 24h ×0.1909090909090909"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:34Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6715",
-            "title": "Prevent autofill in workflow model fields",
-            "url": "https://github.com/KellisLab/Mantis/pull/6715",
-            "notes": [
-              "12th in 24h ×0.17499999999999996"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:38Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6716",
-            "title": "Ignore stale Inspector reference responses",
-            "url": "https://github.com/KellisLab/Mantis/pull/6716",
-            "notes": [
-              "13th in 24h ×0.16153846153846152"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:41Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6717",
-            "title": "Stop Composer tool spinners when a turn ends",
-            "url": "https://github.com/KellisLab/Mantis/pull/6717",
-            "notes": [
-              "14th in 24h ×0.14999999999999997"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:45Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6718",
-            "title": "Test featured Space cards at mobile width",
-            "url": "https://github.com/KellisLab/Mantis/pull/6718",
-            "notes": [
-              "15th in 24h ×0.13999999999999999"
-            ]
-          },
-          {
-            "at": "2026-12-11T03:24:59Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6719",
-            "title": "Show when Composer cannot copy an answer",
-            "url": "https://github.com/KellisLab/Mantis/pull/6719",
-            "notes": [
-              "15th in 24h ×0.13999999999999999"
-            ]
-          },
-          {
-            "at": "2026-12-11T03:25:07Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6721",
-            "title": "Name Magic Lasso in Timeline selections",
-            "url": "https://github.com/KellisLab/Mantis/pull/6721",
-            "notes": [
-              "16th in 24h ×0.13124999999999998"
-            ]
-          },
-          {
-            "at": "2026-12-11T03:25:15Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6722",
-            "title": "Clear stale map search results when switching modes",
-            "url": "https://github.com/KellisLab/Mantis/pull/6722",
-            "notes": [
-              "17th in 24h ×0.12352941176470586"
-            ]
-          },
-          {
-            "at": "2026-12-11T04:20:51Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6723",
-            "title": "Filter Space search results by author and ownership",
-            "url": "https://github.com/KellisLab/Mantis/pull/6723",
-            "notes": [
-              "18th in 24h ×0.11666666666666664"
-            ]
-          },
-          {
-            "at": "2026-12-11T04:22:35Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6724",
-            "title": "Make inline Composer Bag citations more compact",
-            "url": "https://github.com/KellisLab/Mantis/pull/6724",
-            "notes": [
-              "19th in 24h ×0.11052631578947367"
-            ]
-          },
-          {
-            "at": "2026-12-11T04:45:54Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6725",
-            "title": "Fit Home controls and activity to the available width",
-            "url": "https://github.com/KellisLab/Mantis/pull/6725",
-            "notes": [
-              "20th in 24h ×0.10499999999999998"
-            ]
-          },
-          {
-            "at": "2026-12-11T05:52:50Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6720",
-            "title": "Keep quoted commas inside Keywords panel terms",
-            "url": "https://github.com/KellisLab/Mantis/pull/6720",
-            "notes": [
-              "20th in 24h ×0.10499999999999998"
-            ]
-          }
-        ],
-        "14": [
-          {
-            "at": "2026-12-06T19:10:30Z",
-            "category": "pr",
-            "points": 15,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6671",
-            "title": "Allow creating empty semantic Spaces",
-            "url": "https://github.com/KellisLab/Mantis/pull/6671",
-            "notes": []
-          },
-          {
-            "at": "2026-12-09T04:10:04Z",
-            "category": "pr",
-            "points": 15,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6687",
-            "title": "feat(extensions): support temporary map point highlights",
-            "url": "https://github.com/KellisLab/Mantis/pull/6687",
-            "notes": []
-          },
-          {
-            "at": "2026-12-10T03:15:28Z",
-            "category": "pr",
-            "points": 14,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6694",
-            "title": "Show errors when Audio Space creation fails",
-            "url": "https://github.com/KellisLab/Mantis/pull/6694",
-            "notes": [
-              "2th in 24h ×1"
-            ]
-          },
-          {
-            "at": "2026-12-10T05:07:21Z",
-            "category": "pr",
-            "points": 11,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6695",
-            "title": "Keep Virtual Manolis archive deploys on the frontend",
-            "url": "https://github.com/KellisLab/Mantis/pull/6695",
-            "notes": [
-              "2th in 24h ×1"
-            ]
-          },
-          {
-            "at": "2026-12-10T06:09:20Z",
-            "category": "pr",
-            "points": 6,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6696",
-            "title": "Label feedback entry points Report a Bug",
-            "url": "https://github.com/KellisLab/Mantis/pull/6696",
-            "notes": [
-              "3th in 24h ×0.8"
-            ]
-          },
-          {
-            "at": "2026-12-10T06:09:44Z",
-            "category": "pr",
-            "points": 4,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6697",
-            "title": "Show Home search suggestions above the input",
-            "url": "https://github.com/KellisLab/Mantis/pull/6697",
-            "notes": [
-              "4th in 24h ×0.65"
-            ]
-          },
-          {
-            "at": "2026-12-10T06:10:07Z",
-            "category": "pr",
-            "points": 5,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6698",
-            "title": "Preserve Markdown code during math normalization",
-            "url": "https://github.com/KellisLab/Mantis/pull/6698",
-            "notes": [
-              "5th in 24h ×0.5"
-            ]
-          },
-          {
-            "at": "2026-12-10T22:37:27Z",
-            "category": "pr",
-            "points": 5,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6701",
-            "title": "Recover completed uploads in Space creation",
-            "url": "https://github.com/KellisLab/Mantis/pull/6701",
-            "notes": [
-              "6th in 24h ×0.35"
-            ]
-          },
-          {
-            "at": "2026-12-11T00:03:03Z",
-            "category": "pr",
-            "points": 3,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6704",
-            "title": "Show CSV map creation validation details",
-            "url": "https://github.com/KellisLab/Mantis/pull/6704",
-            "notes": [
-              "7th in 24h ×0.29999999999999993"
-            ]
-          },
-          {
-            "at": "2026-12-11T00:03:06Z",
-            "category": "pr",
-            "points": 2,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6705",
-            "title": "Test workspace split resizing and panel reopening",
-            "url": "https://github.com/KellisLab/Mantis/pull/6705",
-            "notes": [
-              "8th in 24h ×0.26249999999999996"
-            ]
-          },
-          {
-            "at": "2026-12-11T00:26:52Z",
-            "category": "pr",
-            "points": 2,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6706",
-            "title": "Assert one Projection model status check on open",
-            "url": "https://github.com/KellisLab/Mantis/pull/6706",
-            "notes": [
-              "9th in 24h ×0.23333333333333328"
-            ]
-          },
-          {
-            "at": "2026-12-11T01:19:38Z",
-            "category": "pr",
-            "points": 2,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6714",
-            "title": "Test sidebar scroll persistence during navigation",
-            "url": "https://github.com/KellisLab/Mantis/pull/6714",
-            "notes": [
-              "10th in 24h ×0.20999999999999996"
-            ]
-          },
-          {
-            "at": "2026-12-11T01:19:42Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6713",
-            "title": "Clarify scheduled workflow run history",
-            "url": "https://github.com/KellisLab/Mantis/pull/6713",
-            "notes": [
-              "11th in 24h ×0.1909090909090909"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:34Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6715",
-            "title": "Prevent autofill in workflow model fields",
-            "url": "https://github.com/KellisLab/Mantis/pull/6715",
-            "notes": [
-              "12th in 24h ×0.17499999999999996"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:38Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6716",
-            "title": "Ignore stale Inspector reference responses",
-            "url": "https://github.com/KellisLab/Mantis/pull/6716",
-            "notes": [
-              "13th in 24h ×0.16153846153846152"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:41Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6717",
-            "title": "Stop Composer tool spinners when a turn ends",
-            "url": "https://github.com/KellisLab/Mantis/pull/6717",
-            "notes": [
-              "14th in 24h ×0.14999999999999997"
-            ]
-          },
-          {
-            "at": "2026-12-11T02:30:45Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6718",
-            "title": "Test featured Space cards at mobile width",
-            "url": "https://github.com/KellisLab/Mantis/pull/6718",
-            "notes": [
-              "15th in 24h ×0.13999999999999999"
-            ]
-          },
-          {
-            "at": "2026-12-11T03:24:59Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6719",
-            "title": "Show when Composer cannot copy an answer",
-            "url": "https://github.com/KellisLab/Mantis/pull/6719",
-            "notes": [
-              "15th in 24h ×0.13999999999999999"
-            ]
-          },
-          {
-            "at": "2026-12-11T03:25:07Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6721",
-            "title": "Name Magic Lasso in Timeline selections",
-            "url": "https://github.com/KellisLab/Mantis/pull/6721",
-            "notes": [
-              "16th in 24h ×0.13124999999999998"
-            ]
-          },
-          {
-            "at": "2026-12-11T03:25:15Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6722",
-            "title": "Clear stale map search results when switching modes",
-            "url": "https://github.com/KellisLab/Mantis/pull/6722",
-            "notes": [
-              "17th in 24h ×0.12352941176470586"
-            ]
-          },
-          {
-            "at": "2026-12-11T04:20:51Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6723",
-            "title": "Filter Space search results by author and ownership",
-            "url": "https://github.com/KellisLab/Mantis/pull/6723",
-            "notes": [
-              "18th in 24h ×0.11666666666666664"
-            ]
-          },
-          {
-            "at": "2026-12-11T04:22:35Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6724",
-            "title": "Make inline Composer Bag citations more compact",
-            "url": "https://github.com/KellisLab/Mantis/pull/6724",
-            "notes": [
-              "19th in 24h ×0.11052631578947367"
-            ]
-          },
-          {
-            "at": "2026-12-11T04:45:54Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6725",
-            "title": "Fit Home controls and activity to the available width",
-            "url": "https://github.com/KellisLab/Mantis/pull/6725",
-            "notes": [
-              "20th in 24h ×0.10499999999999998"
-            ]
-          },
-          {
-            "at": "2026-12-11T05:52:50Z",
-            "category": "pr",
-            "points": 1,
-            "kind": "pr",
-            "ref": "KellisLab/Mantis#6720",
-            "title": "Keep quoted commas inside Keywords panel terms",
-            "url": "https://github.com/KellisLab/Mantis/pull/6720",
-            "notes": [
-              "20th in 24h ×0.10499999999999998"
-            ]
-          }
-        ]
-      },
-      "rolling_total": 66,
-      "rank": 3
     },
     {
       "login": "cyberuniversal",
@@ -4763,6 +3678,1084 @@
         ]
       },
       "rolling_total": 41,
+      "rank": 3
+    },
+    {
+      "login": "kaapra081",
+      "name": "Kaavin Prasanna",
+      "total": 126,
+      "days": {
+        "2026-07-17": 9,
+        "2026-07-19": 9,
+        "2026-08-11": 12,
+        "2026-12-06": 15,
+        "2026-12-09": 15,
+        "2026-12-10": 45,
+        "2026-12-11": 21
+      },
+      "dayCounts": {
+        "2026-07-17": {
+          "prs": 1,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-07-19": {
+          "prs": 1,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-08-11": {
+          "prs": 1,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 1
+        },
+        "2026-08-14": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 1,
+          "issues_closed": 1,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-12-06": {
+          "prs": 1,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-12-09": {
+          "prs": 1,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-12-10": {
+          "prs": 6,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-12-11": {
+          "prs": 16,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-07-24": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 1,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        }
+      },
+      "dayBreakdown": {
+        "2026-07-17": {
+          "pr": 9,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-07-19": {
+          "pr": 9,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-08-11": {
+          "pr": 12,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-12-06": {
+          "pr": 15,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-12-09": {
+          "pr": 15,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-12-10": {
+          "pr": 45,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-12-11": {
+          "pr": 21,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        }
+      },
+      "breakdown": {
+        "pr": 126,
+        "review": 0,
+        "issue": 0,
+        "docs": 0,
+        "other": 0
+      },
+      "counts": {
+        "prs": 27,
+        "reviews": 0,
+        "confirmed_issues": 1,
+        "fixed_bonuses": 0,
+        "manual": 0,
+        "prs_coauthored": 1,
+        "issues_closed": 1,
+        "review_submissions": 0,
+        "docs_prs": 0,
+        "bug_prs": 1
+      },
+      "sizes": {
+        "XS": 0,
+        "S": 13,
+        "M": 10,
+        "L": 4,
+        "XL": 0
+      },
+      "contributions": [],
+      "ledger": [
+        {
+          "at": "2026-07-17T02:47:41Z",
+          "category": "pr",
+          "points": 9,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#2970",
+          "title": "fix(experimental-map): keep bag connection lines anchored when the bag label goes off-screen (#2938)",
+          "url": "https://github.com/KellisLab/Mantis/pull/2970",
+          "notes": []
+        },
+        {
+          "at": "2026-07-19T16:34:01Z",
+          "category": "pr",
+          "points": 9,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#2925",
+          "title": "fix(workflows): make the sidebar save button say what it does (#2920)",
+          "url": "https://github.com/KellisLab/Mantis/pull/2925",
+          "notes": []
+        },
+        {
+          "at": "2026-08-11T23:00:58Z",
+          "category": "pr",
+          "points": 12,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#3835",
+          "title": "Fix XLSX tabular upload preview parsing",
+          "url": "https://github.com/KellisLab/Mantis/pull/3835",
+          "notes": [
+            "bug fix"
+          ]
+        },
+        {
+          "at": "2026-12-06T19:10:30Z",
+          "category": "pr",
+          "points": 15,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6671",
+          "title": "Allow creating empty semantic Spaces",
+          "url": "https://github.com/KellisLab/Mantis/pull/6671",
+          "notes": []
+        },
+        {
+          "at": "2026-12-09T04:10:04Z",
+          "category": "pr",
+          "points": 15,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6687",
+          "title": "feat(extensions): support temporary map point highlights",
+          "url": "https://github.com/KellisLab/Mantis/pull/6687",
+          "notes": []
+        },
+        {
+          "at": "2026-12-10T03:15:28Z",
+          "category": "pr",
+          "points": 14,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6694",
+          "title": "Show errors when Audio Space creation fails",
+          "url": "https://github.com/KellisLab/Mantis/pull/6694",
+          "notes": [
+            "2th in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-12-10T05:07:21Z",
+          "category": "pr",
+          "points": 11,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6695",
+          "title": "Keep Virtual Manolis archive deploys on the frontend",
+          "url": "https://github.com/KellisLab/Mantis/pull/6695",
+          "notes": [
+            "2th in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-12-10T06:09:20Z",
+          "category": "pr",
+          "points": 6,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6696",
+          "title": "Label feedback entry points Report a Bug",
+          "url": "https://github.com/KellisLab/Mantis/pull/6696",
+          "notes": [
+            "3th in 24h ×0.8"
+          ]
+        },
+        {
+          "at": "2026-12-10T06:09:44Z",
+          "category": "pr",
+          "points": 4,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6697",
+          "title": "Show Home search suggestions above the input",
+          "url": "https://github.com/KellisLab/Mantis/pull/6697",
+          "notes": [
+            "4th in 24h ×0.65"
+          ]
+        },
+        {
+          "at": "2026-12-10T06:10:07Z",
+          "category": "pr",
+          "points": 5,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6698",
+          "title": "Preserve Markdown code during math normalization",
+          "url": "https://github.com/KellisLab/Mantis/pull/6698",
+          "notes": [
+            "5th in 24h ×0.5"
+          ]
+        },
+        {
+          "at": "2026-12-10T22:37:27Z",
+          "category": "pr",
+          "points": 5,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6701",
+          "title": "Recover completed uploads in Space creation",
+          "url": "https://github.com/KellisLab/Mantis/pull/6701",
+          "notes": [
+            "6th in 24h ×0.35"
+          ]
+        },
+        {
+          "at": "2026-12-11T00:03:03Z",
+          "category": "pr",
+          "points": 3,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6704",
+          "title": "Show CSV map creation validation details",
+          "url": "https://github.com/KellisLab/Mantis/pull/6704",
+          "notes": [
+            "7th in 24h ×0.29999999999999993"
+          ]
+        },
+        {
+          "at": "2026-12-11T00:03:06Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6705",
+          "title": "Test workspace split resizing and panel reopening",
+          "url": "https://github.com/KellisLab/Mantis/pull/6705",
+          "notes": [
+            "8th in 24h ×0.26249999999999996"
+          ]
+        },
+        {
+          "at": "2026-12-11T00:26:52Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6706",
+          "title": "Assert one Projection model status check on open",
+          "url": "https://github.com/KellisLab/Mantis/pull/6706",
+          "notes": [
+            "9th in 24h ×0.23333333333333328"
+          ]
+        },
+        {
+          "at": "2026-12-11T01:19:38Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6714",
+          "title": "Test sidebar scroll persistence during navigation",
+          "url": "https://github.com/KellisLab/Mantis/pull/6714",
+          "notes": [
+            "10th in 24h ×0.20999999999999996"
+          ]
+        },
+        {
+          "at": "2026-12-11T01:19:42Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6713",
+          "title": "Clarify scheduled workflow run history",
+          "url": "https://github.com/KellisLab/Mantis/pull/6713",
+          "notes": [
+            "11th in 24h ×0.1909090909090909"
+          ]
+        },
+        {
+          "at": "2026-12-11T02:30:34Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6715",
+          "title": "Prevent autofill in workflow model fields",
+          "url": "https://github.com/KellisLab/Mantis/pull/6715",
+          "notes": [
+            "12th in 24h ×0.17499999999999996"
+          ]
+        },
+        {
+          "at": "2026-12-11T02:30:38Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6716",
+          "title": "Ignore stale Inspector reference responses",
+          "url": "https://github.com/KellisLab/Mantis/pull/6716",
+          "notes": [
+            "13th in 24h ×0.16153846153846152"
+          ]
+        },
+        {
+          "at": "2026-12-11T02:30:41Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6717",
+          "title": "Stop Composer tool spinners when a turn ends",
+          "url": "https://github.com/KellisLab/Mantis/pull/6717",
+          "notes": [
+            "14th in 24h ×0.14999999999999997"
+          ]
+        },
+        {
+          "at": "2026-12-11T02:30:45Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6718",
+          "title": "Test featured Space cards at mobile width",
+          "url": "https://github.com/KellisLab/Mantis/pull/6718",
+          "notes": [
+            "15th in 24h ×0.13999999999999999"
+          ]
+        },
+        {
+          "at": "2026-12-11T03:24:59Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6719",
+          "title": "Show when Composer cannot copy an answer",
+          "url": "https://github.com/KellisLab/Mantis/pull/6719",
+          "notes": [
+            "15th in 24h ×0.13999999999999999"
+          ]
+        },
+        {
+          "at": "2026-12-11T03:25:07Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6721",
+          "title": "Name Magic Lasso in Timeline selections",
+          "url": "https://github.com/KellisLab/Mantis/pull/6721",
+          "notes": [
+            "16th in 24h ×0.13124999999999998"
+          ]
+        },
+        {
+          "at": "2026-12-11T03:25:15Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6722",
+          "title": "Clear stale map search results when switching modes",
+          "url": "https://github.com/KellisLab/Mantis/pull/6722",
+          "notes": [
+            "17th in 24h ×0.12352941176470586"
+          ]
+        },
+        {
+          "at": "2026-12-11T04:20:51Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6723",
+          "title": "Filter Space search results by author and ownership",
+          "url": "https://github.com/KellisLab/Mantis/pull/6723",
+          "notes": [
+            "18th in 24h ×0.11666666666666664"
+          ]
+        },
+        {
+          "at": "2026-12-11T04:22:35Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6724",
+          "title": "Make inline Composer Bag citations more compact",
+          "url": "https://github.com/KellisLab/Mantis/pull/6724",
+          "notes": [
+            "19th in 24h ×0.11052631578947367"
+          ]
+        },
+        {
+          "at": "2026-12-11T04:45:54Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6725",
+          "title": "Fit Home controls and activity to the available width",
+          "url": "https://github.com/KellisLab/Mantis/pull/6725",
+          "notes": [
+            "20th in 24h ×0.10499999999999998"
+          ]
+        },
+        {
+          "at": "2026-12-11T05:52:50Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#6720",
+          "title": "Keep quoted commas inside Keywords panel terms",
+          "url": "https://github.com/KellisLab/Mantis/pull/6720",
+          "notes": [
+            "20th in 24h ×0.10499999999999998"
+          ]
+        }
+      ],
+      "windows": {
+        "7": 26,
+        "14": 96
+      },
+      "windowCounts": {
+        "7": {
+          "prs": 17,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "14": {
+          "prs": 24,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        }
+      },
+      "windowBreakdown": {
+        "7": {
+          "pr": 26,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "14": {
+          "pr": 96,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        }
+      },
+      "windowDimensions": {
+        "7": {
+          "overall": 26,
+          "shipping": 26,
+          "review": 0,
+          "bugs": 0,
+          "docs": 0
+        },
+        "14": {
+          "overall": 96,
+          "shipping": 96,
+          "review": 0,
+          "bugs": 0,
+          "docs": 0
+        }
+      },
+      "windowLedger": {
+        "7": [
+          {
+            "at": "2026-12-10T22:37:27Z",
+            "category": "pr",
+            "points": 5,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6701",
+            "title": "Recover completed uploads in Space creation",
+            "url": "https://github.com/KellisLab/Mantis/pull/6701",
+            "notes": [
+              "6th in 24h ×0.35"
+            ]
+          },
+          {
+            "at": "2026-12-11T00:03:03Z",
+            "category": "pr",
+            "points": 3,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6704",
+            "title": "Show CSV map creation validation details",
+            "url": "https://github.com/KellisLab/Mantis/pull/6704",
+            "notes": [
+              "7th in 24h ×0.29999999999999993"
+            ]
+          },
+          {
+            "at": "2026-12-11T00:03:06Z",
+            "category": "pr",
+            "points": 2,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6705",
+            "title": "Test workspace split resizing and panel reopening",
+            "url": "https://github.com/KellisLab/Mantis/pull/6705",
+            "notes": [
+              "8th in 24h ×0.26249999999999996"
+            ]
+          },
+          {
+            "at": "2026-12-11T00:26:52Z",
+            "category": "pr",
+            "points": 2,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6706",
+            "title": "Assert one Projection model status check on open",
+            "url": "https://github.com/KellisLab/Mantis/pull/6706",
+            "notes": [
+              "9th in 24h ×0.23333333333333328"
+            ]
+          },
+          {
+            "at": "2026-12-11T01:19:38Z",
+            "category": "pr",
+            "points": 2,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6714",
+            "title": "Test sidebar scroll persistence during navigation",
+            "url": "https://github.com/KellisLab/Mantis/pull/6714",
+            "notes": [
+              "10th in 24h ×0.20999999999999996"
+            ]
+          },
+          {
+            "at": "2026-12-11T01:19:42Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6713",
+            "title": "Clarify scheduled workflow run history",
+            "url": "https://github.com/KellisLab/Mantis/pull/6713",
+            "notes": [
+              "11th in 24h ×0.1909090909090909"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:34Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6715",
+            "title": "Prevent autofill in workflow model fields",
+            "url": "https://github.com/KellisLab/Mantis/pull/6715",
+            "notes": [
+              "12th in 24h ×0.17499999999999996"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:38Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6716",
+            "title": "Ignore stale Inspector reference responses",
+            "url": "https://github.com/KellisLab/Mantis/pull/6716",
+            "notes": [
+              "13th in 24h ×0.16153846153846152"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:41Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6717",
+            "title": "Stop Composer tool spinners when a turn ends",
+            "url": "https://github.com/KellisLab/Mantis/pull/6717",
+            "notes": [
+              "14th in 24h ×0.14999999999999997"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:45Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6718",
+            "title": "Test featured Space cards at mobile width",
+            "url": "https://github.com/KellisLab/Mantis/pull/6718",
+            "notes": [
+              "15th in 24h ×0.13999999999999999"
+            ]
+          },
+          {
+            "at": "2026-12-11T03:24:59Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6719",
+            "title": "Show when Composer cannot copy an answer",
+            "url": "https://github.com/KellisLab/Mantis/pull/6719",
+            "notes": [
+              "15th in 24h ×0.13999999999999999"
+            ]
+          },
+          {
+            "at": "2026-12-11T03:25:07Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6721",
+            "title": "Name Magic Lasso in Timeline selections",
+            "url": "https://github.com/KellisLab/Mantis/pull/6721",
+            "notes": [
+              "16th in 24h ×0.13124999999999998"
+            ]
+          },
+          {
+            "at": "2026-12-11T03:25:15Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6722",
+            "title": "Clear stale map search results when switching modes",
+            "url": "https://github.com/KellisLab/Mantis/pull/6722",
+            "notes": [
+              "17th in 24h ×0.12352941176470586"
+            ]
+          },
+          {
+            "at": "2026-12-11T04:20:51Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6723",
+            "title": "Filter Space search results by author and ownership",
+            "url": "https://github.com/KellisLab/Mantis/pull/6723",
+            "notes": [
+              "18th in 24h ×0.11666666666666664"
+            ]
+          },
+          {
+            "at": "2026-12-11T04:22:35Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6724",
+            "title": "Make inline Composer Bag citations more compact",
+            "url": "https://github.com/KellisLab/Mantis/pull/6724",
+            "notes": [
+              "19th in 24h ×0.11052631578947367"
+            ]
+          },
+          {
+            "at": "2026-12-11T04:45:54Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6725",
+            "title": "Fit Home controls and activity to the available width",
+            "url": "https://github.com/KellisLab/Mantis/pull/6725",
+            "notes": [
+              "20th in 24h ×0.10499999999999998"
+            ]
+          },
+          {
+            "at": "2026-12-11T05:52:50Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6720",
+            "title": "Keep quoted commas inside Keywords panel terms",
+            "url": "https://github.com/KellisLab/Mantis/pull/6720",
+            "notes": [
+              "20th in 24h ×0.10499999999999998"
+            ]
+          }
+        ],
+        "14": [
+          {
+            "at": "2026-12-06T19:10:30Z",
+            "category": "pr",
+            "points": 15,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6671",
+            "title": "Allow creating empty semantic Spaces",
+            "url": "https://github.com/KellisLab/Mantis/pull/6671",
+            "notes": []
+          },
+          {
+            "at": "2026-12-09T04:10:04Z",
+            "category": "pr",
+            "points": 15,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6687",
+            "title": "feat(extensions): support temporary map point highlights",
+            "url": "https://github.com/KellisLab/Mantis/pull/6687",
+            "notes": []
+          },
+          {
+            "at": "2026-12-10T03:15:28Z",
+            "category": "pr",
+            "points": 14,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6694",
+            "title": "Show errors when Audio Space creation fails",
+            "url": "https://github.com/KellisLab/Mantis/pull/6694",
+            "notes": [
+              "2th in 24h ×1"
+            ]
+          },
+          {
+            "at": "2026-12-10T05:07:21Z",
+            "category": "pr",
+            "points": 11,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6695",
+            "title": "Keep Virtual Manolis archive deploys on the frontend",
+            "url": "https://github.com/KellisLab/Mantis/pull/6695",
+            "notes": [
+              "2th in 24h ×1"
+            ]
+          },
+          {
+            "at": "2026-12-10T06:09:20Z",
+            "category": "pr",
+            "points": 6,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6696",
+            "title": "Label feedback entry points Report a Bug",
+            "url": "https://github.com/KellisLab/Mantis/pull/6696",
+            "notes": [
+              "3th in 24h ×0.8"
+            ]
+          },
+          {
+            "at": "2026-12-10T06:09:44Z",
+            "category": "pr",
+            "points": 4,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6697",
+            "title": "Show Home search suggestions above the input",
+            "url": "https://github.com/KellisLab/Mantis/pull/6697",
+            "notes": [
+              "4th in 24h ×0.65"
+            ]
+          },
+          {
+            "at": "2026-12-10T06:10:07Z",
+            "category": "pr",
+            "points": 5,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6698",
+            "title": "Preserve Markdown code during math normalization",
+            "url": "https://github.com/KellisLab/Mantis/pull/6698",
+            "notes": [
+              "5th in 24h ×0.5"
+            ]
+          },
+          {
+            "at": "2026-12-10T22:37:27Z",
+            "category": "pr",
+            "points": 5,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6701",
+            "title": "Recover completed uploads in Space creation",
+            "url": "https://github.com/KellisLab/Mantis/pull/6701",
+            "notes": [
+              "6th in 24h ×0.35"
+            ]
+          },
+          {
+            "at": "2026-12-11T00:03:03Z",
+            "category": "pr",
+            "points": 3,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6704",
+            "title": "Show CSV map creation validation details",
+            "url": "https://github.com/KellisLab/Mantis/pull/6704",
+            "notes": [
+              "7th in 24h ×0.29999999999999993"
+            ]
+          },
+          {
+            "at": "2026-12-11T00:03:06Z",
+            "category": "pr",
+            "points": 2,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6705",
+            "title": "Test workspace split resizing and panel reopening",
+            "url": "https://github.com/KellisLab/Mantis/pull/6705",
+            "notes": [
+              "8th in 24h ×0.26249999999999996"
+            ]
+          },
+          {
+            "at": "2026-12-11T00:26:52Z",
+            "category": "pr",
+            "points": 2,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6706",
+            "title": "Assert one Projection model status check on open",
+            "url": "https://github.com/KellisLab/Mantis/pull/6706",
+            "notes": [
+              "9th in 24h ×0.23333333333333328"
+            ]
+          },
+          {
+            "at": "2026-12-11T01:19:38Z",
+            "category": "pr",
+            "points": 2,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6714",
+            "title": "Test sidebar scroll persistence during navigation",
+            "url": "https://github.com/KellisLab/Mantis/pull/6714",
+            "notes": [
+              "10th in 24h ×0.20999999999999996"
+            ]
+          },
+          {
+            "at": "2026-12-11T01:19:42Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6713",
+            "title": "Clarify scheduled workflow run history",
+            "url": "https://github.com/KellisLab/Mantis/pull/6713",
+            "notes": [
+              "11th in 24h ×0.1909090909090909"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:34Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6715",
+            "title": "Prevent autofill in workflow model fields",
+            "url": "https://github.com/KellisLab/Mantis/pull/6715",
+            "notes": [
+              "12th in 24h ×0.17499999999999996"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:38Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6716",
+            "title": "Ignore stale Inspector reference responses",
+            "url": "https://github.com/KellisLab/Mantis/pull/6716",
+            "notes": [
+              "13th in 24h ×0.16153846153846152"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:41Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6717",
+            "title": "Stop Composer tool spinners when a turn ends",
+            "url": "https://github.com/KellisLab/Mantis/pull/6717",
+            "notes": [
+              "14th in 24h ×0.14999999999999997"
+            ]
+          },
+          {
+            "at": "2026-12-11T02:30:45Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6718",
+            "title": "Test featured Space cards at mobile width",
+            "url": "https://github.com/KellisLab/Mantis/pull/6718",
+            "notes": [
+              "15th in 24h ×0.13999999999999999"
+            ]
+          },
+          {
+            "at": "2026-12-11T03:24:59Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6719",
+            "title": "Show when Composer cannot copy an answer",
+            "url": "https://github.com/KellisLab/Mantis/pull/6719",
+            "notes": [
+              "15th in 24h ×0.13999999999999999"
+            ]
+          },
+          {
+            "at": "2026-12-11T03:25:07Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6721",
+            "title": "Name Magic Lasso in Timeline selections",
+            "url": "https://github.com/KellisLab/Mantis/pull/6721",
+            "notes": [
+              "16th in 24h ×0.13124999999999998"
+            ]
+          },
+          {
+            "at": "2026-12-11T03:25:15Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6722",
+            "title": "Clear stale map search results when switching modes",
+            "url": "https://github.com/KellisLab/Mantis/pull/6722",
+            "notes": [
+              "17th in 24h ×0.12352941176470586"
+            ]
+          },
+          {
+            "at": "2026-12-11T04:20:51Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6723",
+            "title": "Filter Space search results by author and ownership",
+            "url": "https://github.com/KellisLab/Mantis/pull/6723",
+            "notes": [
+              "18th in 24h ×0.11666666666666664"
+            ]
+          },
+          {
+            "at": "2026-12-11T04:22:35Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6724",
+            "title": "Make inline Composer Bag citations more compact",
+            "url": "https://github.com/KellisLab/Mantis/pull/6724",
+            "notes": [
+              "19th in 24h ×0.11052631578947367"
+            ]
+          },
+          {
+            "at": "2026-12-11T04:45:54Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6725",
+            "title": "Fit Home controls and activity to the available width",
+            "url": "https://github.com/KellisLab/Mantis/pull/6725",
+            "notes": [
+              "20th in 24h ×0.10499999999999998"
+            ]
+          },
+          {
+            "at": "2026-12-11T05:52:50Z",
+            "category": "pr",
+            "points": 1,
+            "kind": "pr",
+            "ref": "KellisLab/Mantis#6720",
+            "title": "Keep quoted commas inside Keywords panel terms",
+            "url": "https://github.com/KellisLab/Mantis/pull/6720",
+            "notes": [
+              "20th in 24h ×0.10499999999999998"
+            ]
+          }
+        ]
+      },
+      "rolling_total": 26,
       "rank": 4
     },
     {
@@ -52236,10 +52229,10 @@
     {
       "login": "LucaVor",
       "name": null,
-      "total": 1034,
+      "total": 1021,
       "days": {
         "2025-04-18": 14,
-        "2025-11-02": 38,
+        "2025-11-02": 25,
         "2025-11-04": 20,
         "2025-10-23": 17,
         "2025-11-22": 16,
@@ -52401,13 +52394,13 @@
         },
         "2025-11-02": {
           "prs": 2,
-          "reviews": 1,
+          "reviews": 0,
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
           "manual": 0,
           "prs_coauthored": 0,
           "issues_closed": 0,
-          "review_submissions": 3,
+          "review_submissions": 0,
           "docs_prs": 0,
           "bug_prs": 0
         },
@@ -53106,7 +53099,7 @@
         },
         "2025-11-02": {
           "pr": 25,
-          "review": 13,
+          "review": 0,
           "issue": 0,
           "docs": 0,
           "other": 0
@@ -53373,20 +53366,20 @@
       },
       "breakdown": {
         "pr": 892,
-        "review": 142,
+        "review": 129,
         "issue": 0,
         "docs": 0,
         "other": 0
       },
       "counts": {
         "prs": 91,
-        "reviews": 41,
+        "reviews": 40,
         "confirmed_issues": 4,
         "fixed_bonuses": 0,
         "manual": 0,
         "prs_coauthored": 10,
         "issues_closed": 2,
-        "review_submissions": 53,
+        "review_submissions": 50,
         "docs_prs": 0,
         "bug_prs": 0
       },
@@ -53411,20 +53404,6 @@
             "changes requested",
             "nontrivial PR",
             "change addressed"
-          ]
-        },
-        {
-          "at": "2025-11-02T02:30:05Z",
-          "category": "review",
-          "points": 13,
-          "kind": "review",
-          "ref": "KellisLab/MantisExtensions#26",
-          "title": "Tabs feature",
-          "url": "https://github.com/KellisLab/MantisExtensions/pull/26",
-          "notes": [
-            "changes requested",
-            "inline comments",
-            "nontrivial PR"
           ]
         },
         {
@@ -63390,7 +63369,7 @@
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
           "manual": 0,
-          "prs_coauthored": 1,
+          "prs_coauthored": 0,
           "issues_closed": 0,
           "review_submissions": 0,
           "docs_prs": 0,
@@ -80321,27 +80300,14 @@
     {
       "login": "onlineinfoh",
       "name": "Tianxi Liang",
-      "total": 66,
+      "total": 50,
       "days": {
         "2025-12-05": 33,
-        "2025-12-11": 16,
         "2026-02-08": 17
       },
       "dayCounts": {
         "2025-12-05": {
           "prs": 2,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2025-12-11": {
-          "prs": 1,
           "reviews": 0,
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
@@ -80445,13 +80411,6 @@
           "docs": 0,
           "other": 0
         },
-        "2025-12-11": {
-          "pr": 16,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
         "2026-02-08": {
           "pr": 0,
           "review": 17,
@@ -80461,14 +80420,14 @@
         }
       },
       "breakdown": {
-        "pr": 49,
+        "pr": 33,
         "review": 17,
         "issue": 0,
         "docs": 0,
         "other": 0
       },
       "counts": {
-        "prs": 3,
+        "prs": 2,
         "reviews": 5,
         "confirmed_issues": 2,
         "fixed_bonuses": 0,
@@ -80483,7 +80442,7 @@
         "XS": 0,
         "S": 0,
         "M": 0,
-        "L": 2,
+        "L": 1,
         "XL": 1
       },
       "contributions": [],
@@ -80509,16 +80468,6 @@
           "notes": [
             "2th in 24h ×1"
           ]
-        },
-        {
-          "at": "2025-12-11T02:57:42Z",
-          "category": "pr",
-          "points": 16,
-          "kind": "pr",
-          "ref": "KellisLab/MantisExtensionsBackend#7",
-          "title": "Space creation using Mantis SDK with error handling",
-          "url": "https://github.com/KellisLab/MantisExtensionsBackend/pull/7",
-          "notes": []
         },
         {
           "at": "2026-02-08T18:48:53Z",
@@ -86179,7 +86128,7 @@
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
           "manual": 0,
-          "prs_coauthored": 8,
+          "prs_coauthored": 7,
           "issues_closed": 0,
           "review_submissions": 0,
           "docs_prs": 0,
@@ -101402,7 +101351,7 @@
       ],
       "windows": {
         "7": 0,
-        "14": 13
+        "14": 0
       },
       "windowCounts": {
         "7": {
@@ -101418,7 +101367,7 @@
           "bug_prs": 0
         },
         "14": {
-          "prs": 1,
+          "prs": 0,
           "reviews": 0,
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
@@ -101427,7 +101376,7 @@
           "issues_closed": 0,
           "review_submissions": 0,
           "docs_prs": 0,
-          "bug_prs": 1
+          "bug_prs": 0
         }
       },
       "windowBreakdown": {
@@ -101439,7 +101388,7 @@
           "other": 0
         },
         "14": {
-          "pr": 13,
+          "pr": 0,
           "review": 0,
           "issue": 0,
           "docs": 0,
@@ -101455,8 +101404,8 @@
           "docs": 0
         },
         "14": {
-          "overall": 13,
-          "shipping": 13,
+          "overall": 0,
+          "shipping": 0,
           "review": 0,
           "bugs": 0,
           "docs": 0
@@ -101464,20 +101413,7 @@
       },
       "windowLedger": {
         "7": [],
-        "14": [
-          {
-            "at": "2026-12-03T02:50:54Z",
-            "category": "pr",
-            "points": 13,
-            "kind": "pr",
-            "ref": "KellisLab/MantisAPI#2611",
-            "title": "Fix conduit variable mutation session-first identity",
-            "url": "https://github.com/KellisLab/MantisAPI/pull/2611",
-            "notes": [
-              "bug fix"
-            ]
-          }
-        ]
+        "14": []
       },
       "rolling_total": 0,
       "rank": 91
@@ -106156,11 +106092,1060 @@
       "rank": 107
     },
     {
-      "login": "Chessing234",
+      "login": "chessing234",
       "name": "Taksh Kothari",
-      "total": 833,
+      "total": 366,
       "days": {
         "2026-07-04": 7,
+        "2026-10-12": 61,
+        "2026-10-19": 108,
+        "2026-10-20": 73,
+        "2026-10-22": 47,
+        "2026-10-25": 16,
+        "2026-10-24": 14,
+        "2026-09-29": 32,
+        "2026-09-27": 8
+      },
+      "dayCounts": {
+        "2026-07-04": {
+          "prs": 1,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-10-12": {
+          "prs": 5,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 2,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 1
+        },
+        "2026-10-13": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 2,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-10-15": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 1,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-10-19": {
+          "prs": 14,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 9
+        },
+        "2026-10-20": {
+          "prs": 19,
+          "reviews": 4,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 9,
+          "docs_prs": 3,
+          "bug_prs": 12
+        },
+        "2026-10-22": {
+          "prs": 2,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 2
+        },
+        "2026-10-25": {
+          "prs": 0,
+          "reviews": 2,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 2,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-10-29": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 1,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-10-30": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 5,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-10-24": {
+          "prs": 0,
+          "reviews": 2,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 2,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-09-29": {
+          "prs": 0,
+          "reviews": 4,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 4,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-12-04": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 1,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-09-27": {
+          "prs": 0,
+          "reviews": 2,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 2,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-09-17": {
+          "prs": 0,
+          "reviews": 1,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 1,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "2026-11-24": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 1,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        }
+      },
+      "dayBreakdown": {
+        "2026-07-04": {
+          "pr": 7,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-10-12": {
+          "pr": 61,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-10-19": {
+          "pr": 108,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-10-20": {
+          "pr": 32,
+          "review": 36,
+          "issue": 0,
+          "docs": 5,
+          "other": 0
+        },
+        "2026-10-22": {
+          "pr": 47,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-10-25": {
+          "pr": 0,
+          "review": 16,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-10-24": {
+          "pr": 0,
+          "review": 14,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-09-29": {
+          "pr": 0,
+          "review": 32,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "2026-09-27": {
+          "pr": 0,
+          "review": 8,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        }
+      },
+      "breakdown": {
+        "pr": 255,
+        "review": 106,
+        "issue": 0,
+        "docs": 5,
+        "other": 0
+      },
+      "counts": {
+        "prs": 41,
+        "reviews": 15,
+        "confirmed_issues": 0,
+        "fixed_bonuses": 0,
+        "manual": 0,
+        "prs_coauthored": 12,
+        "issues_closed": 1,
+        "review_submissions": 20,
+        "docs_prs": 3,
+        "bug_prs": 24
+      },
+      "sizes": {
+        "XS": 2,
+        "S": 0,
+        "M": 3,
+        "L": 14,
+        "XL": 22
+      },
+      "contributions": [],
+      "ledger": [
+        {
+          "at": "2026-07-04T11:07:42Z",
+          "category": "pr",
+          "points": 7,
+          "kind": "pr",
+          "ref": "KellisLab/MantisExtensionsBackend#9",
+          "title": "fix: return 502 instead of invalid HTTP status 40 in get_proxy error path",
+          "url": "https://github.com/KellisLab/MantisExtensionsBackend/pull/9",
+          "notes": []
+        },
+        {
+          "at": "2026-10-12T13:09:03Z",
+          "category": "pr",
+          "points": 19,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4202",
+          "title": "Show the record that breaks a symbolic claim",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4202",
+          "notes": [
+            "bug fix"
+          ]
+        },
+        {
+          "at": "2026-10-12T13:50:15Z",
+          "category": "pr",
+          "points": 14,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4204",
+          "title": "Check Jarvis tool results against a prior prediction",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4204",
+          "notes": [
+            "2th in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-10-12T13:50:20Z",
+          "category": "pr",
+          "points": 12,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4206",
+          "title": "Draft a workflow from a trace and check edge contracts",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4206",
+          "notes": [
+            "3th in 24h ×0.8"
+          ]
+        },
+        {
+          "at": "2026-10-12T15:19:22Z",
+          "category": "pr",
+          "points": 9,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4205",
+          "title": "Suggest one Jarvis action from repeated panel events",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4205",
+          "notes": [
+            "4th in 24h ×0.65"
+          ]
+        },
+        {
+          "at": "2026-10-12T15:21:15Z",
+          "category": "pr",
+          "points": 7,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4203",
+          "title": "Learn Horn rules from accepted derivations",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4203",
+          "notes": [
+            "5th in 24h ×0.5"
+          ]
+        },
+        {
+          "at": "2026-10-19T10:46:55Z",
+          "category": "pr",
+          "points": 13,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4354",
+          "title": "Accept a repeated search as a Map Panel node",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4354",
+          "notes": []
+        },
+        {
+          "at": "2026-10-19T10:46:59Z",
+          "category": "pr",
+          "points": 18,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4355",
+          "title": "Record an explicit term check on the workflow node",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4355",
+          "notes": [
+            "bug fix",
+            "2th in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-10-19T13:41:43Z",
+          "category": "pr",
+          "points": 17,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4359",
+          "title": "Bring grounded idea intersections to API main",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4359",
+          "notes": [
+            "bug fix",
+            "3th in 24h ×0.8"
+          ]
+        },
+        {
+          "at": "2026-10-19T13:42:01Z",
+          "category": "pr",
+          "points": 14,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4360",
+          "title": "Add private Semantic Hot/Cold rounds over original embeddings",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4360",
+          "notes": [
+            "bug fix",
+            "4th in 24h ×0.65"
+          ]
+        },
+        {
+          "at": "2026-10-19T14:32:44Z",
+          "category": "pr",
+          "points": 8,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4362",
+          "title": "Add original-embedding Meaning Magnets and private presets",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4362",
+          "notes": [
+            "5th in 24h ×0.5"
+          ]
+        },
+        {
+          "at": "2026-10-19T15:24:09Z",
+          "category": "pr",
+          "points": 6,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5524",
+          "title": "Play Semantic Hot/Cold inside native Mantis exploration panels",
+          "url": "https://github.com/KellisLab/Mantis/pull/5524",
+          "notes": [
+            "6th in 24h ×0.35"
+          ]
+        },
+        {
+          "at": "2026-10-19T15:24:13Z",
+          "category": "pr",
+          "points": 5,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5526",
+          "title": "Add Meaning Magnets as a native movable Mantis panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5526",
+          "notes": [
+            "7th in 24h ×0.29999999999999993"
+          ]
+        },
+        {
+          "at": "2026-10-19T17:15:45Z",
+          "category": "pr",
+          "points": 6,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4363",
+          "title": "Add grounded mechanism transfer with original embedding ranking and human review",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4363",
+          "notes": [
+            "bug fix",
+            "8th in 24h ×0.26249999999999996"
+          ]
+        },
+        {
+          "at": "2026-10-19T18:28:07Z",
+          "category": "pr",
+          "points": 5,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4369",
+          "title": "Add explicit human-refutation triggers with bounded native review drafts",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4369",
+          "notes": [
+            "bug fix",
+            "9th in 24h ×0.23333333333333328"
+          ]
+        },
+        {
+          "at": "2026-10-19T18:28:13Z",
+          "category": "pr",
+          "points": 4,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5527",
+          "title": "Add Mechanism Transfer Lab as a native movable Mantis panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5527",
+          "notes": [
+            "bug fix",
+            "10th in 24h ×0.20999999999999996"
+          ]
+        },
+        {
+          "at": "2026-10-19T18:34:26Z",
+          "category": "pr",
+          "points": 4,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4367",
+          "title": "Add runnable first-party Lab Kits and saved example-centroid lenses",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4367",
+          "notes": [
+            "bug fix",
+            "11th in 24h ×0.1909090909090909"
+          ]
+        },
+        {
+          "at": "2026-10-19T18:43:28Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5539",
+          "title": "perf(space): load optional import progress on demand",
+          "url": "https://github.com/KellisLab/Mantis/pull/5539",
+          "notes": [
+            "12th in 24h ×0.17499999999999996"
+          ]
+        },
+        {
+          "at": "2026-10-19T19:27:56Z",
+          "category": "pr",
+          "points": 3,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5533",
+          "title": "Integrate Semantic Triggers into the native Knowledge panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5533",
+          "notes": [
+            "bug fix",
+            "13th in 24h ×0.16153846153846152"
+          ]
+        },
+        {
+          "at": "2026-10-19T20:33:59Z",
+          "category": "pr",
+          "points": 3,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5536",
+          "title": "Capture and review observed slides in the native Fieldworker panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5536",
+          "notes": [
+            "bug fix",
+            "14th in 24h ×0.14999999999999997"
+          ]
+        },
+        {
+          "at": "2026-10-20T01:52:53Z",
+          "category": "pr",
+          "points": 3,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5531",
+          "title": "Integrate runnable Lab Kits into native Artemis and saved lenses",
+          "url": "https://github.com/KellisLab/Mantis/pull/5531",
+          "notes": [
+            "bug fix",
+            "15th in 24h ×0.13999999999999999"
+          ]
+        },
+        {
+          "at": "2026-10-20T03:50:56Z",
+          "category": "pr",
+          "points": 3,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4364",
+          "title": "Complete Collection Studio teaching and reviewed dataset exports",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4364",
+          "notes": [
+            "bug fix",
+            "16th in 24h ×0.13124999999999998"
+          ]
+        },
+        {
+          "at": "2026-10-20T05:38:58Z",
+          "category": "pr",
+          "points": 3,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5528",
+          "title": "Embed Collection Studio teaching, corrections and review in Artemis",
+          "url": "https://github.com/KellisLab/Mantis/pull/5528",
+          "notes": [
+            "bug fix",
+            "17th in 24h ×0.12352941176470586"
+          ]
+        },
+        {
+          "at": "2026-10-20T05:39:05Z",
+          "category": "docs",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5554",
+          "title": "Document actual native Lens Forge training, evaluation and reuse",
+          "url": "https://github.com/KellisLab/Mantis/pull/5554",
+          "notes": [
+            "documentation",
+            "18th in 24h ×0.11666666666666664"
+          ]
+        },
+        {
+          "at": "2026-10-20T05:42:09Z",
+          "category": "docs",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5558",
+          "title": "docs: verify Gradient Compass through actual native and HTTP workflow",
+          "url": "https://github.com/KellisLab/Mantis/pull/5558",
+          "notes": [
+            "documentation",
+            "19th in 24h ×0.11052631578947367"
+          ]
+        },
+        {
+          "at": "2026-10-20T05:42:15Z",
+          "category": "docs",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5557",
+          "title": "Replace Memory and Synthesizer illustrations with actual native walkthroughs",
+          "url": "https://github.com/KellisLab/Mantis/pull/5557",
+          "notes": [
+            "documentation",
+            "20th in 24h ×0.10499999999999998"
+          ]
+        },
+        {
+          "at": "2026-10-20T07:55:38Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4396",
+          "title": "Clarify Parallel Worlds coordinate inputs without changing scores",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4396",
+          "notes": [
+            "bug fix",
+            "21th in 24h ×0.09999999999999998"
+          ]
+        },
+        {
+          "at": "2026-10-20T07:57:03Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5555",
+          "title": "Correct Parallel Worlds labels to describe map-coordinate similarity",
+          "url": "https://github.com/KellisLab/Mantis/pull/5555",
+          "notes": [
+            "bug fix",
+            "22th in 24h ×0.09545454545454544"
+          ]
+        },
+        {
+          "at": "2026-10-20T09:25:44Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4373",
+          "title": "Acquire timestamped video slides for reviewed Fieldworker records",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4373",
+          "notes": [
+            "bug fix",
+            "23th in 24h ×0.09130434782608694"
+          ]
+        },
+        {
+          "at": "2026-10-20T09:27:04Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4368",
+          "title": "Rank competing experiments and record categorical outcomes",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4368",
+          "notes": [
+            "24th in 24h ×0.08749999999999998"
+          ]
+        },
+        {
+          "at": "2026-10-20T09:28:24Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4393",
+          "title": "Complete source-bound boundary and test proposals in Idea Collider",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4393",
+          "notes": [
+            "bug fix",
+            "25th in 24h ×0.08399999999999999"
+          ]
+        },
+        {
+          "at": "2026-10-20T09:29:43Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4395",
+          "title": "Reuse reviewed Teach Mantis preferences in native Knowledge Search",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4395",
+          "notes": [
+            "bug fix",
+            "26th in 24h ×0.08076923076923076"
+          ]
+        },
+        {
+          "at": "2026-10-20T09:31:06Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5532",
+          "title": "Add native Next Best Experiment outcome-table panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5532",
+          "notes": [
+            "27th in 24h ×0.07777777777777777"
+          ]
+        },
+        {
+          "at": "2026-10-20T09:32:26Z",
+          "category": "pr",
+          "points": 1,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5556",
+          "title": "Reuse taught preferences in the native Knowledge Search panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5556",
+          "notes": [
+            "bug fix",
+            "28th in 24h ×0.07499999999999998"
+          ]
+        },
+        {
+          "at": "2026-10-20T10:39:48Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4374",
+          "title": "Complete semantic version comparison, adoption and retained rollback",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4374",
+          "notes": [
+            "bug fix",
+            "29th in 24h ×0.07241379310344827"
+          ]
+        },
+        {
+          "at": "2026-10-20T10:40:51Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5537",
+          "title": "Add native Semantic Versions panel and adopted search consumers",
+          "url": "https://github.com/KellisLab/Mantis/pull/5537",
+          "notes": [
+            "bug fix",
+            "30th in 24h ×0.06999999999999999"
+          ]
+        },
+        {
+          "at": "2026-10-20T14:14:26Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#3909",
+          "title": "Land reviewed knowledge, retrieval, and embedding feature stack on main",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/3909",
+          "notes": [
+            "bug fix",
+            "27th in 24h ×0.07777777777777777"
+          ]
+        },
+        {
+          "at": "2026-10-20T15:40:42Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4361",
+          "title": "Add Workflow Wind Tunnel saved-page fault comparisons",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4361",
+          "notes": [
+            "25th in 24h ×0.08399999999999999"
+          ]
+        },
+        {
+          "at": "2026-10-20T15:42:10Z",
+          "category": "pr",
+          "points": 2,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5525",
+          "title": "Rehearse workflow failures inside the native Artemis panel",
+          "url": "https://github.com/KellisLab/Mantis/pull/5525",
+          "notes": [
+            "26th in 24h ×0.08076923076923076"
+          ]
+        },
+        {
+          "at": "2026-10-22T08:22:58Z",
+          "category": "pr",
+          "points": 24,
+          "kind": "pr",
+          "ref": "KellisLab/MantisAPI#4394",
+          "title": "Record reviewed map actions and replay through native workflows",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4394",
+          "notes": [
+            "bug fix"
+          ]
+        },
+        {
+          "at": "2026-10-22T08:36:59Z",
+          "category": "pr",
+          "points": 23,
+          "kind": "pr",
+          "ref": "KellisLab/Mantis#5559",
+          "title": "Record and replay native research workflows in Mantis panels",
+          "url": "https://github.com/KellisLab/Mantis/pull/5559",
+          "notes": [
+            "bug fix",
+            "2th in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-10-25T00:04:07Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/Mantis#5668",
+          "title": "Preserve CI caches and reduce verdict queue delays",
+          "url": "https://github.com/KellisLab/Mantis/pull/5668",
+          "notes": [
+            "approved",
+            "nontrivial PR"
+          ]
+        },
+        {
+          "at": "2026-10-25T00:10:15Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#4528",
+          "title": "Serve map previews of public Spaces to signed-out visitors",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4528",
+          "notes": [
+            "approved",
+            "nontrivial PR",
+            "2th review in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-10-20T03:37:26Z",
+          "category": "review",
+          "points": 9,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#4207",
+          "title": "feat(monitor): teacher-drafted corrections and SFT/DPO training views",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4207",
+          "notes": [
+            "commented",
+            "inline comments",
+            "nontrivial PR"
+          ]
+        },
+        {
+          "at": "2026-10-20T03:42:34Z",
+          "category": "review",
+          "points": 9,
+          "kind": "review",
+          "ref": "KellisLab/Mantis#5419",
+          "title": "feat(monitor): teacher corrections review and SFT/DPO dataset downloads",
+          "url": "https://github.com/KellisLab/Mantis/pull/5419",
+          "notes": [
+            "commented",
+            "inline comments",
+            "nontrivial PR",
+            "2th review in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-10-20T01:18:56Z",
+          "category": "review",
+          "points": 9,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#4240",
+          "title": "feat(monitor): opt-in live learning with OpenClaw-RL, visible in Monitor",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4240",
+          "notes": [
+            "commented",
+            "inline comments",
+            "nontrivial PR"
+          ]
+        },
+        {
+          "at": "2026-10-20T01:18:49Z",
+          "category": "review",
+          "points": 9,
+          "kind": "review",
+          "ref": "KellisLab/Mantis#5440",
+          "title": "feat(monitor): live-learning feedback and batches in the Learning view",
+          "url": "https://github.com/KellisLab/Mantis/pull/5440",
+          "notes": [
+            "commented",
+            "inline comments",
+            "nontrivial PR"
+          ]
+        },
+        {
+          "at": "2026-10-24T23:57:55Z",
+          "category": "review",
+          "points": 14,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#4532",
+          "title": "Seed a minimal space so the browser suite can run on a fresh database",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/4532",
+          "notes": [
+            "changes requested",
+            "nontrivial PR",
+            "change addressed"
+          ]
+        },
+        {
+          "at": "2026-09-29T11:13:28Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#2620",
+          "title": "Authorize Agno workflow run WebSockets by owner",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/2620",
+          "notes": [
+            "approved",
+            "nontrivial PR"
+          ]
+        },
+        {
+          "at": "2026-09-29T10:26:39Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#2680",
+          "title": "Limit Composer file uploads",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/2680",
+          "notes": [
+            "approved",
+            "nontrivial PR"
+          ]
+        },
+        {
+          "at": "2026-09-29T11:01:09Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#2621",
+          "title": "Bind raw chat WebSocket to session user id",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/2621",
+          "notes": [
+            "approved",
+            "nontrivial PR",
+            "2th review in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-09-29T10:38:54Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/MantisAPI#2622",
+          "title": "Add space ACL to gradients endpoints",
+          "url": "https://github.com/KellisLab/MantisAPI/pull/2622",
+          "notes": [
+            "approved",
+            "nontrivial PR",
+            "2th review in 24h ×1"
+          ]
+        },
+        {
+          "at": "2026-09-27T15:06:31Z",
+          "category": "review",
+          "points": 8,
+          "kind": "review",
+          "ref": "KellisLab/Mantis#4165",
+          "title": "Bound presigned uploads and signing work",
+          "url": "https://github.com/KellisLab/Mantis/pull/4165",
+          "notes": [
+            "approved",
+            "nontrivial PR"
+          ]
+        }
+      ],
+      "windows": {
+        "7": 0,
+        "14": 0
+      },
+      "windowCounts": {
+        "7": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 0,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        },
+        "14": {
+          "prs": 0,
+          "reviews": 0,
+          "confirmed_issues": 0,
+          "fixed_bonuses": 0,
+          "manual": 0,
+          "prs_coauthored": 1,
+          "issues_closed": 0,
+          "review_submissions": 0,
+          "docs_prs": 0,
+          "bug_prs": 0
+        }
+      },
+      "windowBreakdown": {
+        "7": {
+          "pr": 0,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        },
+        "14": {
+          "pr": 0,
+          "review": 0,
+          "issue": 0,
+          "docs": 0,
+          "other": 0
+        }
+      },
+      "windowDimensions": {
+        "7": {
+          "overall": 0,
+          "shipping": 0,
+          "review": 0,
+          "bugs": 0,
+          "docs": 0
+        },
+        "14": {
+          "overall": 0,
+          "shipping": 0,
+          "review": 0,
+          "bugs": 0,
+          "docs": 0
+        }
+      },
+      "windowLedger": {
+        "7": [],
+        "14": []
+      },
+      "rolling_total": 0,
+      "rank": 108
+    },
+    {
+      "login": "Chessing234",
+      "name": "Taksh Kothari",
+      "total": 826,
+      "days": {
         "2026-07-05": 17,
         "2026-07-24": 34,
         "2026-07-29": 36,
@@ -106190,18 +107175,6 @@
         "2026-10-11": 10
       },
       "dayCounts": {
-        "2026-07-04": {
-          "prs": 1,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
         "2026-07-05": {
           "prs": 2,
           "reviews": 0,
@@ -106588,13 +107561,6 @@
         }
       },
       "dayBreakdown": {
-        "2026-07-04": {
-          "pr": 7,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
         "2026-07-05": {
           "pr": 17,
           "review": 0,
@@ -106786,14 +107752,14 @@
         }
       },
       "breakdown": {
-        "pr": 580,
+        "pr": 573,
         "review": 249,
         "issue": 0,
         "docs": 4,
         "other": 0
       },
       "counts": {
-        "prs": 374,
+        "prs": 373,
         "reviews": 43,
         "confirmed_issues": 20,
         "fixed_bonuses": 0,
@@ -106805,7 +107771,7 @@
         "bug_prs": 100
       },
       "sizes": {
-        "XS": 23,
+        "XS": 22,
         "S": 79,
         "M": 98,
         "L": 87,
@@ -106814,16 +107780,6 @@
       "contributions": [],
       "ledger": [
         {
-          "at": "2026-07-04T11:07:42Z",
-          "category": "pr",
-          "points": 7,
-          "kind": "pr",
-          "ref": "KellisLab/MantisExtensionsBackend#9",
-          "title": "fix: return 502 instead of invalid HTTP status 40 in get_proxy error path",
-          "url": "https://github.com/KellisLab/MantisExtensionsBackend/pull/9",
-          "notes": []
-        },
-        {
           "at": "2026-07-05T06:38:31Z",
           "category": "pr",
           "points": 17,
@@ -106831,9 +107787,7 @@
           "ref": "KellisLab/mantis-docs#5",
           "title": "Add overview guides for Composer, exploration, and analysis",
           "url": "https://github.com/KellisLab/mantis-docs/pull/5",
-          "notes": [
-            "2th in 24h ×1"
-          ]
+          "notes": []
         },
         {
           "at": "2026-07-24T07:10:46Z",
@@ -109619,7 +110573,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 108
+      "rank": 109
     },
     {
       "login": "vili179",
@@ -109829,7 +110783,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 109
+      "rank": 110
     },
     {
       "login": "AryanSudhirDev",
@@ -110563,7 +111517,7 @@
       ],
       "windows": {
         "7": 0,
-        "14": 18
+        "14": 0
       },
       "windowCounts": {
         "7": {
@@ -110579,7 +111533,7 @@
           "bug_prs": 0
         },
         "14": {
-          "prs": 1,
+          "prs": 0,
           "reviews": 0,
           "confirmed_issues": 0,
           "fixed_bonuses": 0,
@@ -110600,7 +111554,7 @@
           "other": 0
         },
         "14": {
-          "pr": 18,
+          "pr": 0,
           "review": 0,
           "issue": 0,
           "docs": 0,
@@ -110616,8 +111570,8 @@
           "docs": 0
         },
         "14": {
-          "overall": 18,
-          "shipping": 18,
+          "overall": 0,
+          "shipping": 0,
           "review": 0,
           "bugs": 0,
           "docs": 0
@@ -110625,23 +111579,10 @@
       },
       "windowLedger": {
         "7": [],
-        "14": [
-          {
-            "at": "2026-12-03T05:36:35Z",
-            "category": "pr",
-            "points": 18,
-            "kind": "pr",
-            "ref": "KellisLab/MantisAPI#2854",
-            "title": "feat: import recent GitHub action items",
-            "url": "https://github.com/KellisLab/MantisAPI/pull/2854",
-            "notes": [
-              "2th in 24h ×1"
-            ]
-          }
-        ]
+        "14": []
       },
       "rolling_total": 0,
-      "rank": 110
+      "rank": 111
     },
     {
       "login": "varvarakarenski",
@@ -111079,7 +112020,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 111
+      "rank": 112
     },
     {
       "login": "absol761",
@@ -112164,7 +113105,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 112
+      "rank": 113
     },
     {
       "login": "Coder-13-11",
@@ -112726,7 +113667,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 113
+      "rank": 114
     },
     {
       "login": "gnosisHermes",
@@ -112891,7 +113832,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 114
+      "rank": 115
     },
     {
       "login": "pandeylakshya207-max",
@@ -113295,7 +114236,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 115
+      "rank": 116
     },
     {
       "login": "ThomasdeChillaz",
@@ -113502,7 +114443,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 116
+      "rank": 117
     },
     {
       "login": "Rafa-Ross",
@@ -113799,7 +114740,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 117
+      "rank": 118
     },
     {
       "login": "JerryChen1974",
@@ -113937,7 +114878,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 118
+      "rank": 119
     },
     {
       "login": "Cruz-Arnzen",
@@ -114499,7 +115440,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 119
+      "rank": 120
     },
     {
       "login": "amywang2010",
@@ -116079,7 +117020,7 @@
         ]
       },
       "rolling_total": 0,
-      "rank": 120
+      "rank": 121
     },
     {
       "login": "einstefer",
@@ -116275,7 +117216,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 121
+      "rank": 122
     },
     {
       "login": "devesht01",
@@ -116404,7 +117345,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 122
+      "rank": 123
     },
     {
       "login": "Rouler4wd",
@@ -116569,7 +117510,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 123
+      "rank": 124
     },
     {
       "login": "alexandragreenwood",
@@ -116988,7 +117929,7 @@
         ]
       },
       "rolling_total": 0,
-      "rank": 124
+      "rank": 125
     },
     {
       "login": "larpedsol",
@@ -117210,7 +118151,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 125
+      "rank": 126
     },
     {
       "login": "vedshah01",
@@ -117362,7 +118303,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 126
+      "rank": 127
     },
     {
       "login": "muskaansaraf-hue",
@@ -117626,7 +118567,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 127
+      "rank": 128
     },
     {
       "login": "PARTHANAND0009",
@@ -118518,7 +119459,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 128
+      "rank": 129
     },
     {
       "login": "f3z8",
@@ -118670,7 +119611,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 129
+      "rank": 130
     },
     {
       "login": "alexgreenwood28",
@@ -118847,7 +119788,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 130
+      "rank": 131
     },
     {
       "login": "nitin-keshavan",
@@ -118985,7 +119926,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 131
+      "rank": 132
     },
     {
       "login": "shubhrasingh-24",
@@ -120325,7 +121266,7 @@
         ]
       },
       "rolling_total": 0,
-      "rank": 132
+      "rank": 133
     },
     {
       "login": "AadhavP",
@@ -120442,7 +121383,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 133
+      "rank": 134
     },
     {
       "login": "VihanAggarwal",
@@ -120955,7 +121896,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 134
+      "rank": 135
     },
     {
       "login": "Gun-Akash",
@@ -121292,7 +122233,7 @@
         ]
       },
       "rolling_total": 0,
-      "rank": 135
+      "rank": 136
     },
     {
       "login": "VatsalDesai152",
@@ -122239,7 +123180,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 136
+      "rank": 137
     },
     {
       "login": "FungousLand1941",
@@ -122685,7 +123626,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 137
+      "rank": 138
     },
     {
       "login": "neha-sharma-geoai",
@@ -123009,7 +123950,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 138
+      "rank": 139
     },
     {
       "login": "alexisdav",
@@ -123126,7 +124067,7 @@
         "14": []
       },
       "rolling_total": 0,
-      "rank": 139
+      "rank": 140
     },
     {
       "login": "codebuff-team",
@@ -123296,1026 +124237,6 @@
           "fixed_bonuses": 0,
           "manual": 0,
           "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        }
-      },
-      "windowBreakdown": {
-        "7": {
-          "pr": 0,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "14": {
-          "pr": 0,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        }
-      },
-      "windowDimensions": {
-        "7": {
-          "overall": 0,
-          "shipping": 0,
-          "review": 0,
-          "bugs": 0,
-          "docs": 0
-        },
-        "14": {
-          "overall": 0,
-          "shipping": 0,
-          "review": 0,
-          "bugs": 0,
-          "docs": 0
-        }
-      },
-      "windowLedger": {
-        "7": [],
-        "14": []
-      },
-      "rolling_total": 0,
-      "rank": 140
-    },
-    {
-      "login": "chessing234",
-      "name": "Taksh Kothari",
-      "total": 359,
-      "days": {
-        "2026-10-12": 61,
-        "2026-10-19": 108,
-        "2026-10-20": 73,
-        "2026-10-22": 47,
-        "2026-10-25": 16,
-        "2026-10-24": 14,
-        "2026-09-29": 32,
-        "2026-09-27": 8
-      },
-      "dayCounts": {
-        "2026-10-12": {
-          "prs": 5,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 2,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 1
-        },
-        "2026-10-13": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 2,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-10-15": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 1,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-10-19": {
-          "prs": 14,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 9
-        },
-        "2026-10-20": {
-          "prs": 19,
-          "reviews": 4,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 9,
-          "docs_prs": 3,
-          "bug_prs": 12
-        },
-        "2026-10-22": {
-          "prs": 2,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 2
-        },
-        "2026-10-25": {
-          "prs": 0,
-          "reviews": 2,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 2,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-10-29": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 1,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-10-30": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 5,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-10-24": {
-          "prs": 0,
-          "reviews": 2,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 2,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-09-29": {
-          "prs": 0,
-          "reviews": 4,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 4,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-12-04": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 1,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-09-27": {
-          "prs": 0,
-          "reviews": 2,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 2,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-09-17": {
-          "prs": 0,
-          "reviews": 1,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 1,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "2026-11-24": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 1,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        }
-      },
-      "dayBreakdown": {
-        "2026-10-12": {
-          "pr": 61,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-10-19": {
-          "pr": 108,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-10-20": {
-          "pr": 32,
-          "review": 36,
-          "issue": 0,
-          "docs": 5,
-          "other": 0
-        },
-        "2026-10-22": {
-          "pr": 47,
-          "review": 0,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-10-25": {
-          "pr": 0,
-          "review": 16,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-10-24": {
-          "pr": 0,
-          "review": 14,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-09-29": {
-          "pr": 0,
-          "review": 32,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        },
-        "2026-09-27": {
-          "pr": 0,
-          "review": 8,
-          "issue": 0,
-          "docs": 0,
-          "other": 0
-        }
-      },
-      "breakdown": {
-        "pr": 248,
-        "review": 106,
-        "issue": 0,
-        "docs": 5,
-        "other": 0
-      },
-      "counts": {
-        "prs": 40,
-        "reviews": 15,
-        "confirmed_issues": 0,
-        "fixed_bonuses": 0,
-        "manual": 0,
-        "prs_coauthored": 12,
-        "issues_closed": 1,
-        "review_submissions": 20,
-        "docs_prs": 3,
-        "bug_prs": 24
-      },
-      "sizes": {
-        "XS": 1,
-        "S": 0,
-        "M": 3,
-        "L": 14,
-        "XL": 22
-      },
-      "contributions": [],
-      "ledger": [
-        {
-          "at": "2026-10-12T13:09:03Z",
-          "category": "pr",
-          "points": 19,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4202",
-          "title": "Show the record that breaks a symbolic claim",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4202",
-          "notes": [
-            "bug fix"
-          ]
-        },
-        {
-          "at": "2026-10-12T13:50:15Z",
-          "category": "pr",
-          "points": 14,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4204",
-          "title": "Check Jarvis tool results against a prior prediction",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4204",
-          "notes": [
-            "2th in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-10-12T13:50:20Z",
-          "category": "pr",
-          "points": 12,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4206",
-          "title": "Draft a workflow from a trace and check edge contracts",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4206",
-          "notes": [
-            "3th in 24h ×0.8"
-          ]
-        },
-        {
-          "at": "2026-10-12T15:19:22Z",
-          "category": "pr",
-          "points": 9,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4205",
-          "title": "Suggest one Jarvis action from repeated panel events",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4205",
-          "notes": [
-            "4th in 24h ×0.65"
-          ]
-        },
-        {
-          "at": "2026-10-12T15:21:15Z",
-          "category": "pr",
-          "points": 7,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4203",
-          "title": "Learn Horn rules from accepted derivations",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4203",
-          "notes": [
-            "5th in 24h ×0.5"
-          ]
-        },
-        {
-          "at": "2026-10-19T10:46:55Z",
-          "category": "pr",
-          "points": 13,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4354",
-          "title": "Accept a repeated search as a Map Panel node",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4354",
-          "notes": []
-        },
-        {
-          "at": "2026-10-19T10:46:59Z",
-          "category": "pr",
-          "points": 18,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4355",
-          "title": "Record an explicit term check on the workflow node",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4355",
-          "notes": [
-            "bug fix",
-            "2th in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-10-19T13:41:43Z",
-          "category": "pr",
-          "points": 17,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4359",
-          "title": "Bring grounded idea intersections to API main",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4359",
-          "notes": [
-            "bug fix",
-            "3th in 24h ×0.8"
-          ]
-        },
-        {
-          "at": "2026-10-19T13:42:01Z",
-          "category": "pr",
-          "points": 14,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4360",
-          "title": "Add private Semantic Hot/Cold rounds over original embeddings",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4360",
-          "notes": [
-            "bug fix",
-            "4th in 24h ×0.65"
-          ]
-        },
-        {
-          "at": "2026-10-19T14:32:44Z",
-          "category": "pr",
-          "points": 8,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4362",
-          "title": "Add original-embedding Meaning Magnets and private presets",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4362",
-          "notes": [
-            "5th in 24h ×0.5"
-          ]
-        },
-        {
-          "at": "2026-10-19T15:24:09Z",
-          "category": "pr",
-          "points": 6,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5524",
-          "title": "Play Semantic Hot/Cold inside native Mantis exploration panels",
-          "url": "https://github.com/KellisLab/Mantis/pull/5524",
-          "notes": [
-            "6th in 24h ×0.35"
-          ]
-        },
-        {
-          "at": "2026-10-19T15:24:13Z",
-          "category": "pr",
-          "points": 5,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5526",
-          "title": "Add Meaning Magnets as a native movable Mantis panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5526",
-          "notes": [
-            "7th in 24h ×0.29999999999999993"
-          ]
-        },
-        {
-          "at": "2026-10-19T17:15:45Z",
-          "category": "pr",
-          "points": 6,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4363",
-          "title": "Add grounded mechanism transfer with original embedding ranking and human review",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4363",
-          "notes": [
-            "bug fix",
-            "8th in 24h ×0.26249999999999996"
-          ]
-        },
-        {
-          "at": "2026-10-19T18:28:07Z",
-          "category": "pr",
-          "points": 5,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4369",
-          "title": "Add explicit human-refutation triggers with bounded native review drafts",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4369",
-          "notes": [
-            "bug fix",
-            "9th in 24h ×0.23333333333333328"
-          ]
-        },
-        {
-          "at": "2026-10-19T18:28:13Z",
-          "category": "pr",
-          "points": 4,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5527",
-          "title": "Add Mechanism Transfer Lab as a native movable Mantis panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5527",
-          "notes": [
-            "bug fix",
-            "10th in 24h ×0.20999999999999996"
-          ]
-        },
-        {
-          "at": "2026-10-19T18:34:26Z",
-          "category": "pr",
-          "points": 4,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4367",
-          "title": "Add runnable first-party Lab Kits and saved example-centroid lenses",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4367",
-          "notes": [
-            "bug fix",
-            "11th in 24h ×0.1909090909090909"
-          ]
-        },
-        {
-          "at": "2026-10-19T18:43:28Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5539",
-          "title": "perf(space): load optional import progress on demand",
-          "url": "https://github.com/KellisLab/Mantis/pull/5539",
-          "notes": [
-            "12th in 24h ×0.17499999999999996"
-          ]
-        },
-        {
-          "at": "2026-10-19T19:27:56Z",
-          "category": "pr",
-          "points": 3,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5533",
-          "title": "Integrate Semantic Triggers into the native Knowledge panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5533",
-          "notes": [
-            "bug fix",
-            "13th in 24h ×0.16153846153846152"
-          ]
-        },
-        {
-          "at": "2026-10-19T20:33:59Z",
-          "category": "pr",
-          "points": 3,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5536",
-          "title": "Capture and review observed slides in the native Fieldworker panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5536",
-          "notes": [
-            "bug fix",
-            "14th in 24h ×0.14999999999999997"
-          ]
-        },
-        {
-          "at": "2026-10-20T01:52:53Z",
-          "category": "pr",
-          "points": 3,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5531",
-          "title": "Integrate runnable Lab Kits into native Artemis and saved lenses",
-          "url": "https://github.com/KellisLab/Mantis/pull/5531",
-          "notes": [
-            "bug fix",
-            "15th in 24h ×0.13999999999999999"
-          ]
-        },
-        {
-          "at": "2026-10-20T03:50:56Z",
-          "category": "pr",
-          "points": 3,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4364",
-          "title": "Complete Collection Studio teaching and reviewed dataset exports",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4364",
-          "notes": [
-            "bug fix",
-            "16th in 24h ×0.13124999999999998"
-          ]
-        },
-        {
-          "at": "2026-10-20T05:38:58Z",
-          "category": "pr",
-          "points": 3,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5528",
-          "title": "Embed Collection Studio teaching, corrections and review in Artemis",
-          "url": "https://github.com/KellisLab/Mantis/pull/5528",
-          "notes": [
-            "bug fix",
-            "17th in 24h ×0.12352941176470586"
-          ]
-        },
-        {
-          "at": "2026-10-20T05:39:05Z",
-          "category": "docs",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5554",
-          "title": "Document actual native Lens Forge training, evaluation and reuse",
-          "url": "https://github.com/KellisLab/Mantis/pull/5554",
-          "notes": [
-            "documentation",
-            "18th in 24h ×0.11666666666666664"
-          ]
-        },
-        {
-          "at": "2026-10-20T05:42:09Z",
-          "category": "docs",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5558",
-          "title": "docs: verify Gradient Compass through actual native and HTTP workflow",
-          "url": "https://github.com/KellisLab/Mantis/pull/5558",
-          "notes": [
-            "documentation",
-            "19th in 24h ×0.11052631578947367"
-          ]
-        },
-        {
-          "at": "2026-10-20T05:42:15Z",
-          "category": "docs",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5557",
-          "title": "Replace Memory and Synthesizer illustrations with actual native walkthroughs",
-          "url": "https://github.com/KellisLab/Mantis/pull/5557",
-          "notes": [
-            "documentation",
-            "20th in 24h ×0.10499999999999998"
-          ]
-        },
-        {
-          "at": "2026-10-20T07:55:38Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4396",
-          "title": "Clarify Parallel Worlds coordinate inputs without changing scores",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4396",
-          "notes": [
-            "bug fix",
-            "21th in 24h ×0.09999999999999998"
-          ]
-        },
-        {
-          "at": "2026-10-20T07:57:03Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5555",
-          "title": "Correct Parallel Worlds labels to describe map-coordinate similarity",
-          "url": "https://github.com/KellisLab/Mantis/pull/5555",
-          "notes": [
-            "bug fix",
-            "22th in 24h ×0.09545454545454544"
-          ]
-        },
-        {
-          "at": "2026-10-20T09:25:44Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4373",
-          "title": "Acquire timestamped video slides for reviewed Fieldworker records",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4373",
-          "notes": [
-            "bug fix",
-            "23th in 24h ×0.09130434782608694"
-          ]
-        },
-        {
-          "at": "2026-10-20T09:27:04Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4368",
-          "title": "Rank competing experiments and record categorical outcomes",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4368",
-          "notes": [
-            "24th in 24h ×0.08749999999999998"
-          ]
-        },
-        {
-          "at": "2026-10-20T09:28:24Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4393",
-          "title": "Complete source-bound boundary and test proposals in Idea Collider",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4393",
-          "notes": [
-            "bug fix",
-            "25th in 24h ×0.08399999999999999"
-          ]
-        },
-        {
-          "at": "2026-10-20T09:29:43Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4395",
-          "title": "Reuse reviewed Teach Mantis preferences in native Knowledge Search",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4395",
-          "notes": [
-            "bug fix",
-            "26th in 24h ×0.08076923076923076"
-          ]
-        },
-        {
-          "at": "2026-10-20T09:31:06Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5532",
-          "title": "Add native Next Best Experiment outcome-table panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5532",
-          "notes": [
-            "27th in 24h ×0.07777777777777777"
-          ]
-        },
-        {
-          "at": "2026-10-20T09:32:26Z",
-          "category": "pr",
-          "points": 1,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5556",
-          "title": "Reuse taught preferences in the native Knowledge Search panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5556",
-          "notes": [
-            "bug fix",
-            "28th in 24h ×0.07499999999999998"
-          ]
-        },
-        {
-          "at": "2026-10-20T10:39:48Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4374",
-          "title": "Complete semantic version comparison, adoption and retained rollback",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4374",
-          "notes": [
-            "bug fix",
-            "29th in 24h ×0.07241379310344827"
-          ]
-        },
-        {
-          "at": "2026-10-20T10:40:51Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5537",
-          "title": "Add native Semantic Versions panel and adopted search consumers",
-          "url": "https://github.com/KellisLab/Mantis/pull/5537",
-          "notes": [
-            "bug fix",
-            "30th in 24h ×0.06999999999999999"
-          ]
-        },
-        {
-          "at": "2026-10-20T14:14:26Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#3909",
-          "title": "Land reviewed knowledge, retrieval, and embedding feature stack on main",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/3909",
-          "notes": [
-            "bug fix",
-            "27th in 24h ×0.07777777777777777"
-          ]
-        },
-        {
-          "at": "2026-10-20T15:40:42Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4361",
-          "title": "Add Workflow Wind Tunnel saved-page fault comparisons",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4361",
-          "notes": [
-            "25th in 24h ×0.08399999999999999"
-          ]
-        },
-        {
-          "at": "2026-10-20T15:42:10Z",
-          "category": "pr",
-          "points": 2,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5525",
-          "title": "Rehearse workflow failures inside the native Artemis panel",
-          "url": "https://github.com/KellisLab/Mantis/pull/5525",
-          "notes": [
-            "26th in 24h ×0.08076923076923076"
-          ]
-        },
-        {
-          "at": "2026-10-22T08:22:58Z",
-          "category": "pr",
-          "points": 24,
-          "kind": "pr",
-          "ref": "KellisLab/MantisAPI#4394",
-          "title": "Record reviewed map actions and replay through native workflows",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4394",
-          "notes": [
-            "bug fix"
-          ]
-        },
-        {
-          "at": "2026-10-22T08:36:59Z",
-          "category": "pr",
-          "points": 23,
-          "kind": "pr",
-          "ref": "KellisLab/Mantis#5559",
-          "title": "Record and replay native research workflows in Mantis panels",
-          "url": "https://github.com/KellisLab/Mantis/pull/5559",
-          "notes": [
-            "bug fix",
-            "2th in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-10-25T00:04:07Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/Mantis#5668",
-          "title": "Preserve CI caches and reduce verdict queue delays",
-          "url": "https://github.com/KellisLab/Mantis/pull/5668",
-          "notes": [
-            "approved",
-            "nontrivial PR"
-          ]
-        },
-        {
-          "at": "2026-10-25T00:10:15Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#4528",
-          "title": "Serve map previews of public Spaces to signed-out visitors",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4528",
-          "notes": [
-            "approved",
-            "nontrivial PR",
-            "2th review in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-10-20T03:37:26Z",
-          "category": "review",
-          "points": 9,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#4207",
-          "title": "feat(monitor): teacher-drafted corrections and SFT/DPO training views",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4207",
-          "notes": [
-            "commented",
-            "inline comments",
-            "nontrivial PR"
-          ]
-        },
-        {
-          "at": "2026-10-20T03:42:34Z",
-          "category": "review",
-          "points": 9,
-          "kind": "review",
-          "ref": "KellisLab/Mantis#5419",
-          "title": "feat(monitor): teacher corrections review and SFT/DPO dataset downloads",
-          "url": "https://github.com/KellisLab/Mantis/pull/5419",
-          "notes": [
-            "commented",
-            "inline comments",
-            "nontrivial PR",
-            "2th review in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-10-20T01:18:56Z",
-          "category": "review",
-          "points": 9,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#4240",
-          "title": "feat(monitor): opt-in live learning with OpenClaw-RL, visible in Monitor",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4240",
-          "notes": [
-            "commented",
-            "inline comments",
-            "nontrivial PR"
-          ]
-        },
-        {
-          "at": "2026-10-20T01:18:49Z",
-          "category": "review",
-          "points": 9,
-          "kind": "review",
-          "ref": "KellisLab/Mantis#5440",
-          "title": "feat(monitor): live-learning feedback and batches in the Learning view",
-          "url": "https://github.com/KellisLab/Mantis/pull/5440",
-          "notes": [
-            "commented",
-            "inline comments",
-            "nontrivial PR"
-          ]
-        },
-        {
-          "at": "2026-10-24T23:57:55Z",
-          "category": "review",
-          "points": 14,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#4532",
-          "title": "Seed a minimal space so the browser suite can run on a fresh database",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/4532",
-          "notes": [
-            "changes requested",
-            "nontrivial PR",
-            "change addressed"
-          ]
-        },
-        {
-          "at": "2026-09-29T11:13:28Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#2620",
-          "title": "Authorize Agno workflow run WebSockets by owner",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/2620",
-          "notes": [
-            "approved",
-            "nontrivial PR"
-          ]
-        },
-        {
-          "at": "2026-09-29T10:26:39Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#2680",
-          "title": "Limit Composer file uploads",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/2680",
-          "notes": [
-            "approved",
-            "nontrivial PR"
-          ]
-        },
-        {
-          "at": "2026-09-29T11:01:09Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#2621",
-          "title": "Bind raw chat WebSocket to session user id",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/2621",
-          "notes": [
-            "approved",
-            "nontrivial PR",
-            "2th review in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-09-29T10:38:54Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/MantisAPI#2622",
-          "title": "Add space ACL to gradients endpoints",
-          "url": "https://github.com/KellisLab/MantisAPI/pull/2622",
-          "notes": [
-            "approved",
-            "nontrivial PR",
-            "2th review in 24h ×1"
-          ]
-        },
-        {
-          "at": "2026-09-27T15:06:31Z",
-          "category": "review",
-          "points": 8,
-          "kind": "review",
-          "ref": "KellisLab/Mantis#4165",
-          "title": "Bound presigned uploads and signing work",
-          "url": "https://github.com/KellisLab/Mantis/pull/4165",
-          "notes": [
-            "approved",
-            "nontrivial PR"
-          ]
-        }
-      ],
-      "windows": {
-        "7": 0,
-        "14": 0
-      },
-      "windowCounts": {
-        "7": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
-        "14": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 0,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 1,
           "issues_closed": 0,
           "review_submissions": 0,
           "docs_prs": 0,
@@ -128289,18 +128210,6 @@
           "docs_prs": 0,
           "bug_prs": 0
         },
-        "2025-11-01": {
-          "prs": 0,
-          "reviews": 0,
-          "confirmed_issues": 1,
-          "fixed_bonuses": 0,
-          "manual": 0,
-          "prs_coauthored": 0,
-          "issues_closed": 0,
-          "review_submissions": 0,
-          "docs_prs": 0,
-          "bug_prs": 0
-        },
         "2026-01-04": {
           "prs": 0,
           "reviews": 0,
@@ -128325,7 +128234,7 @@
       "counts": {
         "prs": 0,
         "reviews": 0,
-        "confirmed_issues": 4,
+        "confirmed_issues": 3,
         "fixed_bonuses": 0,
         "manual": 0,
         "prs_coauthored": 0,

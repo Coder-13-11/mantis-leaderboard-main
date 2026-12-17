@@ -17,10 +17,10 @@ code / review / issues ledger.
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
-| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **97** | 8 | 0 | 0 |
-| 3 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **66** | 22 | 0 | 0 |
-| 4 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
+| 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **98** | 9 | 2 | 12 |
+| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **77** | 7 | 0 | 0 |
+| 3 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
+| 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **26** | 17 | 0 | 0 |
 | 5 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
 | 6 | **Anikait Rana** ([@Penguinz3](https://github.com/Penguinz3)) | **16** | 1 | 0 | 0 |
 | 7 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **15** | 1 | 0 | 0 |
@@ -43,7 +43,7 @@ code / review / issues ledger.
 | 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **41** | 3 | 0 | 1 |
 | 10 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
 
-_Last updated: Thu, 17 Dec 2026 01:02:32 GMT_
+_Last updated: Thu, 17 Dec 2026 07:05:40 GMT_
 <!-- LEADERBOARD:END -->
 
 
