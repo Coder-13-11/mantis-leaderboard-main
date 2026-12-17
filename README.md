@@ -18,32 +18,32 @@ code / review / issues ledger.
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
 | 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **98** | 9 | 2 | 12 |
-| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **77** | 7 | 0 | 0 |
+| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **56** | 5 | 0 | 0 |
 | 3 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
 | 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **26** | 17 | 0 | 0 |
 | 5 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
 | 6 | **Anikait Rana** ([@Penguinz3](https://github.com/Penguinz3)) | **16** | 1 | 0 | 0 |
 | 7 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **15** | 1 | 0 | 0 |
-| 8 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **11** | 1 | 0 | 0 |
-| 9 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
-| 10 | **Spruce Campbell** ([@mtybadger](https://github.com/mtybadger)) | **0** | 0 | 0 | 0 |
+| 8 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
+| 9 | **Spruce Campbell** ([@mtybadger](https://github.com/mtybadger)) | **0** | 0 | 0 | 0 |
+| 10 | **Evan Bell** ([@evbxll](https://github.com/evbxll)) | **0** | 0 | 0 | 0 |
 
 #### Past 14 Days
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
 | 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **197** | 35 | 0 | 0 |
-| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **128** | 11 | 0 | 0 |
+| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **123** | 10 | 0 | 0 |
 | 3 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
 | 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
 | 5 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **96** | 9 | 0 | 0 |
 | 6 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
 | 7 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
-| 8 | **Sameeksha Dadmi** ([@SamDadmi](https://github.com/SamDadmi)) | **47** | 3 | 0 | 0 |
-| 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **41** | 3 | 0 | 1 |
-| 10 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
+| 8 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
+| 9 | [@SaadQacif](https://github.com/SaadQacif) | **36** | 2 | 0 | 3 |
+| 10 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **35** | 2 | 0 | 1 |
 
-_Last updated: Thu, 17 Dec 2026 07:05:40 GMT_
+_Last updated: Thu, 17 Dec 2026 14:14:39 GMT_
 <!-- LEADERBOARD:END -->
 
 
