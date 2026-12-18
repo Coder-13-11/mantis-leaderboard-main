@@ -18,21 +18,21 @@ code / review / issues ledger.
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
 | 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **90** | 8 | 2 | 7 |
-| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **56** | 5 | 0 | 0 |
-| 3 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
+| 2 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
+| 3 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **33** | 3 | 0 | 0 |
 | 4 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
 | 5 | **Anikait Rana** ([@Penguinz3](https://github.com/Penguinz3)) | **16** | 1 | 0 | 0 |
 | 6 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **15** | 1 | 0 | 0 |
-| 7 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **11** | 11 | 0 | 0 |
-| 8 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
-| 9 | **Spruce Campbell** ([@mtybadger](https://github.com/mtybadger)) | **0** | 0 | 0 | 0 |
-| 10 | **Evan Bell** ([@evbxll](https://github.com/evbxll)) | **0** | 0 | 0 | 0 |
+| 7 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
+| 8 | **Spruce Campbell** ([@mtybadger](https://github.com/mtybadger)) | **0** | 0 | 0 | 0 |
+| 9 | **Evan Bell** ([@evbxll](https://github.com/evbxll)) | **0** | 0 | 0 | 0 |
+| 10 | **Zach Marinov** ([@zacmar0](https://github.com/zacmar0)) | **0** | 0 | 0 | 0 |
 
 #### Past 14 Days
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **197** | 35 | 0 | 0 |
+| 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **181** | 34 | 0 | 0 |
 | 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **123** | 10 | 0 | 0 |
 | 3 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
 | 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
@@ -43,7 +43,7 @@ code / review / issues ledger.
 | 9 | [@SaadQacif](https://github.com/SaadQacif) | **36** | 2 | 0 | 3 |
 | 10 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **35** | 2 | 0 | 1 |
 
-_Last updated: Fri, 18 Dec 2026 02:05:54 GMT_
+_Last updated: Fri, 18 Dec 2026 08:04:35 GMT_
 <!-- LEADERBOARD:END -->
 
 
