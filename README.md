@@ -17,16 +17,16 @@ code / review / issues ledger.
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **90** | 8 | 2 | 7 |
+| 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **75** | 7 | 2 | 6 |
 | 2 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
 | 3 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **33** | 3 | 0 | 0 |
 | 4 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
-| 5 | **Anikait Rana** ([@Penguinz3](https://github.com/Penguinz3)) | **16** | 1 | 0 | 0 |
-| 6 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
-| 7 | **Spruce Campbell** ([@mtybadger](https://github.com/mtybadger)) | **0** | 0 | 0 | 0 |
-| 8 | **Evan Bell** ([@evbxll](https://github.com/evbxll)) | **0** | 0 | 0 | 0 |
-| 9 | **Zach Marinov** ([@zacmar0](https://github.com/zacmar0)) | **0** | 0 | 0 | 0 |
-| 10 | [@GatlenCulp](https://github.com/GatlenCulp) | **0** | 0 | 0 | 0 |
+| 5 | **Alvin Zheng** ([@alvinzhengq](https://github.com/alvinzhengq)) | **0** | 0 | 0 | 0 |
+| 6 | **Spruce Campbell** ([@mtybadger](https://github.com/mtybadger)) | **0** | 0 | 0 | 0 |
+| 7 | **Evan Bell** ([@evbxll](https://github.com/evbxll)) | **0** | 0 | 0 | 0 |
+| 8 | **Zach Marinov** ([@zacmar0](https://github.com/zacmar0)) | **0** | 0 | 0 | 0 |
+| 9 | [@GatlenCulp](https://github.com/GatlenCulp) | **0** | 0 | 0 | 0 |
+| 10 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **0** | 0 | 0 | 0 |
 
 #### Past 14 Days
 
@@ -39,11 +39,11 @@ code / review / issues ledger.
 | 5 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
 | 6 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
 | 7 | **Arjun Kulkarni** ([@DemonizedCrush](https://github.com/DemonizedCrush)) | **39** | 2 | 0 | 0 |
-| 8 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **36** | 3 | 0 | 0 |
-| 9 | [@SaadQacif](https://github.com/SaadQacif) | **36** | 2 | 0 | 3 |
-| 10 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **35** | 2 | 0 | 1 |
+| 8 | [@SaadQacif](https://github.com/SaadQacif) | **36** | 2 | 0 | 3 |
+| 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **35** | 2 | 0 | 1 |
+| 10 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **31** | 2 | 0 | 0 |
 
-_Last updated: Fri, 18 Dec 2026 19:40:07 GMT_
+_Last updated: Fri, 18 Dec 2026 23:34:03 GMT_
 <!-- LEADERBOARD:END -->
 
 
