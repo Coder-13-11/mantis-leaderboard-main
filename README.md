@@ -17,7 +17,7 @@ code / review / issues ledger.
 
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
-| 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **75** | 7 | 2 | 6 |
+| 1 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **56** | 6 | 2 | 6 |
 | 2 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **41** | 10 | 0 | 10 |
 | 3 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **33** | 3 | 0 | 0 |
 | 4 | **Yakshith** ([@YakshithK](https://github.com/YakshithK)) | **16** | 1 | 0 | 3 |
@@ -33,8 +33,8 @@ code / review / issues ledger.
 | Rank | Contributor | Points | PRs | Reviews | Issues |
 | :--: | :---------- | -----: | --: | ------: | -----: |
 | 1 | **Sebastien Kawada** ([@chreia](https://github.com/chreia)) | **165** | 33 | 0 | 0 |
-| 2 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **123** | 10 | 0 | 0 |
-| 3 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
+| 2 | **El Yazid Tebbaa** ([@coderyaz856](https://github.com/coderyaz856)) | **115** | 10 | 2 | 12 |
+| 3 | **Aniket Mangalampalli** ([@DarkPhantom738](https://github.com/DarkPhantom738)) | **104** | 9 | 0 | 0 |
 | 4 | **Kaavin Prasanna** ([@kaapra081](https://github.com/kaapra081)) | **96** | 24 | 0 | 0 |
 | 5 | [@VishwanathanV](https://github.com/VishwanathanV) | **60** | 4 | 0 | 0 |
 | 6 | **Mohammed Alnuwaiser** ([@cyberuniversal](https://github.com/cyberuniversal)) | **54** | 11 | 0 | 10 |
@@ -43,7 +43,7 @@ code / review / issues ledger.
 | 9 | **Pascal Passigan** ([@ppxscal](https://github.com/ppxscal)) | **35** | 2 | 0 | 1 |
 | 10 | **Shubhra Singh** ([@shubhrasingh-24](https://github.com/shubhrasingh-24)) | **31** | 2 | 0 | 0 |
 
-_Last updated: Fri, 18 Dec 2026 23:34:03 GMT_
+_Last updated: Sat, 19 Dec 2026 02:34:48 GMT_
 <!-- LEADERBOARD:END -->
 
 
